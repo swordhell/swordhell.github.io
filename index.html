@@ -383,14 +383,14 @@
     <div class="post-body" itemprop="articleBody">
 
       
-          <h2 id="概述"><a href="#概述" class="headerlink" title="概述"></a>概述</h2><p>在日常学习、技术调研与素材整理中，我们经常需要在浏览器（如 Microsoft Edge &#x2F; Chrome）中播放媒体（如 B 站视频、技术公开课、网络播客），并希望将其内录为高品质音频文件（MP3 &#x2F; WAV &#x2F; WebM）。</p>
+          <h2 id="概述"><a href="#概述" class="headerlink" title="概述"></a>概述</h2><p>在日常学习、技术调研与素材整理中，我们经常需要在浏览器（如 Microsoft Edge / Chrome）中播放媒体（如 B 站视频、技术公开课、网络播客），并希望将其内录为高品质音频文件（MP3 / WAV / WebM）。</p>
 <p>然而在实际操作中，常规录制方式往往面临诸多痛点：</p>
 <ol>
 <li><strong>外放麦克风录制</strong>：会混入机械键盘声、环境底噪以及房间混响，音质损失严重；</li>
 <li><strong>系统全局混音录制</strong>：容易将微信、钉钉通知、邮件提醒或系统弹窗提示音一并录入；</li>
 <li><strong>平台底层差异</strong>：Windows 原生支持 WASAPI 声卡回环（Loopback），而 macOS 出于隐私安全限制，对应用内录有严格权限管控，导致跨平台方案难以统一。</li>
 </ol>
-<p>针对上述问题，本文梳理一套<strong>全平台通用的纯净内录方案</strong>：借助 Edge&#x2F;Chromium 原生提供的 <code>chrome.tabCapture</code> API 编写轻量扩展，直接在浏览器数字音频合成层截取目标标签页的数据流。实现<strong>免驱动、跨平台（Mac&#x2F;Windows 完全统一）、零杂音干扰</strong>的高品质内录体验。</p>
+<p>针对上述问题，本文梳理一套<strong>全平台通用的纯净内录方案</strong>：借助 Edge/Chromium 原生提供的 <code>chrome.tabCapture</code> API 编写轻量扩展，直接在浏览器数字音频合成层截取目标标签页的数据流。实现<strong>免驱动、跨平台（Mac/Windows 完全统一）、零杂音干扰</strong>的高品质内录体验。</p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/2026/10/20/cross_platform_edge_audio_recording_guide/#more" rel="contents">
@@ -476,9 +476,9 @@
 
       
           <h1 id="概述"><a href="#概述" class="headerlink" title="概述"></a>概述</h1><p>Go 1.27 不是一次单纯的“性能大升级”，而是一次非常显著的“语言能力 + Runtime 诊断能力 + 标准库现代化 + 工程工具链”的综合升级。</p>
-<p>本文按照**“公司技术分析会 &#x2F; 企业技术升级评估”**的视角来梳理，不做简单的版本 Changelog 罗列，而是深入回答：<strong>Go 1.27 到底改变了什么？哪些特性值得实际投入业务使用？哪些仅需前瞻关注？升级是否有潜在风险与兼容性破坏？</strong></p>
+<p>本文按照<strong>“公司技术分析会 / 企业技术升级评估”</strong>的视角来梳理，不做简单的版本 Changelog 罗列，而是深入回答：<strong>Go 1.27 到底改变了什么？哪些特性值得实际投入业务使用？哪些仅需前瞻关注？升级是否有潜在风险与兼容性破坏？</strong></p>
 <ul>
-<li><strong>定位</strong>：公司内部技术分析会 &#x2F; Go 技术升级评估</li>
+<li><strong>定位</strong>：公司内部技术分析会 / Go 技术升级评估</li>
 <li><strong>核心关键词</strong>：Generic Methods、JSON v2、Goroutine Leak、Runtime、Post-Quantum Crypto、SIMD、工程工具</li>
 </ul>
           <!--noindex-->
@@ -567,36 +567,40 @@
       
           <h1 id="概述"><a href="#概述" class="headerlink" title="概述"></a>概述</h1><p>Go 1.18 至 Go 1.20 是 Go 语言发展史上极具里程碑意义的三个版本：</p>
 <ul>
-<li><strong>Go 1.18</strong>：重构了编程模型，正式引入<strong>泛型（Generics）</strong>、<strong>原生模糊测试（Fuzzing）<strong>和</strong>多模块工作区（Workspace）</strong>。</li>
-<li><strong>Go 1.19</strong>：聚焦于运行时与并发优化，重写了内存模型，引入<strong>软内存限制（<code>GOMEMLIMIT</code>）<strong>和</strong>类型化原子操作（<code>sync/atomic</code>）</strong>。</li>
+<li><strong>Go 1.18</strong>：重构了编程模型，正式引入<strong>泛型（Generics）</strong>、<strong>原生模糊测试（Fuzzing）</strong>和<strong>多模块工作区（Workspace）</strong>。</li>
+<li><strong>Go 1.19</strong>：聚焦于运行时与并发优化，重写了内存模型，引入<strong>软内存限制（<code>GOMEMLIMIT</code>）</strong>和<strong>类型化原子操作（<code>sync/atomic</code>）</strong>。</li>
 <li><strong>Go 1.20</strong>：进一步完善泛型生态与性能，带来 <strong>PGO（配置文件引导优化）</strong>、原生多错误合并（<code>errors.Join</code>）、带取消原因的 Context 以及安全的 Slice 转 Array 等功能。</li>
 </ul>
 <p>本文站在后端工程实践（微服务、中间件、基础设施与区块链节点）的角度，梳理这三个版本的核心特性、设计背景、工程应用场景以及切忌滥用的坑点，帮助大家安全高效地完成升级与代码重构。</p>
 <hr>
-<h3 id="版本核心变化一览"><a href="#版本核心变化一览" class="headerlink" title="版本核心变化一览"></a>版本核心变化一览</h3><table>
+<h3 id="版本核心变化一览"><a href="#版本核心变化一览" class="headerlink" title="版本核心变化一览"></a>版本核心变化一览</h3><div class="table-container">
+<table>
 <thead>
 <tr>
-<th align="left">版本</th>
-<th align="left">核心特性 &#x2F; 改进</th>
-<th align="left">工程价值与适用场景</th>
+<th style="text-align:left">版本</th>
+<th style="text-align:left">核心特性 / 改进</th>
+<th style="text-align:left">工程价值与适用场景</th>
 </tr>
 </thead>
-<tbody><tr>
-<td align="left"><strong>Go 1.18</strong></td>
-<td align="left">泛型 (Generics)、Workspace 工作区、Fuzzing 模糊测试、<code>any</code> 别名</td>
-<td align="left">通用数据结构与工具库复用、Monorepo&#x2F;多模块本地联合调试、高危解析逻辑鲁棒性测试</td>
+<tbody>
+<tr>
+<td style="text-align:left"><strong>Go 1.18</strong></td>
+<td style="text-align:left">泛型 (Generics)、Workspace 工作区、Fuzzing 模糊测试、<code>any</code> 别名</td>
+<td style="text-align:left">通用数据结构与工具库复用、Monorepo/多模块本地联合调试、高危解析逻辑鲁棒性测试</td>
 </tr>
 <tr>
-<td align="left"><strong>Go 1.19</strong></td>
-<td align="left">软内存限制 (<code>GOMEMLIMIT</code>)、类型化 atomic (<code>Int64</code>等)、Doc 注释 Markdown 化</td>
-<td align="left">防止 K8s 容器 OOMKilled、无锁无指针风险的高并发计数器与 Metrics 统计</td>
+<td style="text-align:left"><strong>Go 1.19</strong></td>
+<td style="text-align:left">软内存限制 (<code>GOMEMLIMIT</code>)、类型化 atomic (<code>Int64</code>等)、Doc 注释 Markdown 化</td>
+<td style="text-align:left">防止 K8s 容器 OOMKilled、无锁无指针风险的高并发计数器与 Metrics 统计</td>
 </tr>
 <tr>
-<td align="left"><strong>Go 1.20</strong></td>
-<td align="left">PGO 编译优化、<code>errors.Join</code>、<code>context.WithCancelCause</code>、Slice 转 Array、<code>unsafe</code> 新 API</td>
-<td align="left">线上编译免费换性能提升、批量 Goroutine 错误收集、微服务级联取消源头追溯、高效协议解析</td>
+<td style="text-align:left"><strong>Go 1.20</strong></td>
+<td style="text-align:left">PGO 编译优化、<code>errors.Join</code>、<code>context.WithCancelCause</code>、Slice 转 Array、<code>unsafe</code> 新 API</td>
+<td style="text-align:left">线上编译免费换性能提升、批量 Goroutine 错误收集、微服务级联取消源头追溯、高效协议解析</td>
 </tr>
-</tbody></table>
+</tbody>
+</table>
+</div>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/2026/08/06/go-1.18-20-features/#more" rel="contents">
@@ -685,7 +689,7 @@
 <p>交易本质上由两个独立维度交织而成：</p>
 <ul>
 <li><strong>方向（Side）</strong>：<code>Buy</code>（买入）与 <code>Sell</code>（卖出）</li>
-<li><strong>动作（Action）</strong>：<code>Open</code>（开仓 &#x2F; 建立风险敞口）与 <code>Close</code>（平仓 &#x2F; 对冲消除敞口）</li>
+<li><strong>动作（Action）</strong>：<code>Open</code>（开仓 / 建立风险敞口）与 <code>Close</code>（平仓 / 对冲消除敞口）</li>
 </ul>
 <p>理解了这四种组合及其在底层引擎中的状态转移逻辑，就真正掌握了永续合约最核心的底座。</p>
           <!--noindex-->
@@ -769,7 +773,7 @@
           <h1 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h1><p>下面这份文档适合作为技术博客文章，覆盖了 jq 从入门到实战的大部分常用场景，并且尽量结合 DevOps、区块链节点运维、日志分析等实际工作场景。</p>
 <p>jq 完全教程：JSON 处理神器从入门到实战</p>
 <p>什么是 jq</p>
-<p>jq 是 Linux&#x2F;macOS 下最强大的 JSON 命令行处理工具。</p>
+<p>jq 是 Linux/macOS 下最强大的 JSON 命令行处理工具。</p>
           <!--noindex-->
             <div class="post-button">
               <a class="btn" href="/2026/06/12/jq%20%E5%AE%8C%E5%85%A8%E6%95%99%E7%A8%8B/#more" rel="contents">
@@ -939,14 +943,14 @@
     <div class="post-body" itemprop="articleBody">
 
       
-          <p>**CPU“偶尔飙高”**这种，最怕的就是：你不在现场，它已经恢复了，然后啥线索都没留下。</p>
+          <p><strong>CPU“偶尔飙高”</strong>这种，最怕的就是：你不在现场，它已经恢复了，然后啥线索都没留下。</p>
 <p>你有 root 权限，这就很爽了，能把事情一次性“抓现行”。我按 从快到准 给你一套实战路线，你可以直接照着来。</p>
 <p>⸻</p>
 <p>一、先搞清楚：CPU 是“谁”在高？</p>
 <p>1️⃣ 实时看（马上用）</p>
 <p>top</p>
-<p>重点看这几列：<br>	•	%CPU：谁在吃<br>	•	us &#x2F; sy &#x2F; wa<br>	•	us 高：用户态程序（你的服务、Java、Go、Node）<br>	•	sy 高：内核 &#x2F; 系统调用<br>	•	wa 高：I&#x2F;O 卡住（磁盘 &#x2F; 网络）</p>
-<p>👉 如果你看到的是 Java 300% &#x2F; postgres 200%，事情就简单多了。</p>
+<p>重点看这几列：<br>    •    %CPU：谁在吃<br>    •    us / sy / wa<br>    •    us 高：用户态程序（你的服务、Java、Go、Node）<br>    •    sy 高：内核 / 系统调用<br>    •    wa 高：I/O 卡住（磁盘 / 网络）</p>
+<p>👉 如果你看到的是 Java 300% / postgres 200%，事情就简单多了。</p>
 <p>更推荐：</p>
 <p>htop</p>
 <p>（可视化 + 能看到线程）</p>
@@ -962,44 +966,42 @@
 <p>1️⃣ 开启 sysstat（非常重要）</p>
 <p>systemctl enable sysstat<br>systemctl start sysstat</p>
 <p>它会每 10 分钟自动采样一次，数据保存在：</p>
-<p>&#x2F;var&#x2F;log&#x2F;sysstat&#x2F;</p>
+<p>/var/log/sysstat/</p>
 <p>⸻</p>
 <p>2️⃣ 事后回看 CPU 历史（关键）</p>
 <p>看某一天 CPU 是否异常：</p>
-<p>sar -u -f &#x2F;var&#x2F;log&#x2F;sysstat&#x2F;sa05</p>
-<p>重点关注：<br>	•	%usr<br>	•	%sys<br>	•	%iowait<br>	•	%idle</p>
+<p>sar -u -f /var/log/sysstat/sa05</p>
+<p>重点关注：<br>    •    %usr<br>    •    %sys<br>    •    %iowait<br>    •    %idle</p>
 <p>如果 %idle 掉到 0，那就是满负载了。</p>
 <p>⸻</p>
 <p>五、定位到“哪个进程”</p>
 <p>1️⃣ 看历史中哪个进程吃 CPU（神器）</p>
-<p>sar -q -f &#x2F;var&#x2F;log&#x2F;sysstat&#x2F;sa05</p>
+<p>sar -q -f /var/log/sysstat/sa05</p>
 <p>2️⃣ 按进程统计（更狠）</p>
 <p>pidstat -u 1</p>
-<p>持续输出：<br>	•	哪个 PID<br>	•	每秒吃多少 CPU</p>
-<p>如果你怀疑是 Java &#x2F; PostgreSQL：</p>
+<p>持续输出：<br>    •    哪个 PID<br>    •    每秒吃多少 CPU</p>
+<p>如果你怀疑是 Java / PostgreSQL：</p>
 <p>pidstat -u -p $(pgrep java) 1<br>pidstat -u -p $(pgrep postgres) 1</p>
 <p>⸻</p>
 <p>六、CPU 高的时候自动抓现场（推荐你一定要做）</p>
 <p>方案：超过 80% 自动记录 top</p>
 <figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line"><span class="built_in">cat</span> &lt;&lt; <span class="string">&#x27;EOF&#x27;</span> &gt; /root/cpu_watch.sh</span><br><span class="line"><span class="comment">#!/bin/bash</span></span><br><span class="line"><span class="keyword">while</span> <span class="literal">true</span>; <span class="keyword">do</span></span><br><span class="line">  CPU=$(top -bn1 | awk <span class="string">&#x27;/Cpu/ &#123;print 100 - $8&#125;&#x27;</span>)</span><br><span class="line">  <span class="keyword">if</span> (( $(echo &quot;<span class="variable">$CPU</span> &gt; <span class="number">80</span>&quot; | bc -l) )); <span class="keyword">then</span></span><br><span class="line">    <span class="built_in">echo</span> <span class="string">&quot;==== <span class="subst">$(date)</span> CPU=<span class="variable">$CPU</span> ====&quot;</span> &gt;&gt; /var/log/cpu_spike.log</span><br><span class="line">    top -b -n 1 &gt;&gt; /var/log/cpu_spike.log</span><br><span class="line">  <span class="keyword">fi</span></span><br><span class="line">  <span class="built_in">sleep</span> 10</span><br><span class="line"><span class="keyword">done</span></span><br><span class="line">EOF</span><br><span class="line"></span><br><span class="line"><span class="built_in">chmod</span> +x /root/cpu_watch.sh</span><br><span class="line"><span class="built_in">nohup</span> /root/cpu_watch.sh &amp;</span><br><span class="line"></span><br></pre></td></tr></table></figure>
-
 <p>📌 你之后只需要看：</p>
 <p><code>less /var/log/cpu_spike.log</code></p>
 <p>就能知道：</p>
 <p>是哪一个进程、哪个线程，把 CPU 干爆了</p>
 <p>⸻</p>
-<p>七、如果是 Java &#x2F; Go &#x2F; PostgreSQL（你很可能会遇到）</p>
-<p>🔥 Java<br>	•	top 里看到 Java 高<br>	•	用：</p>
+<p>七、如果是 Java / Go / PostgreSQL（你很可能会遇到）</p>
+<p>🔥 Java<br>    •    top 里看到 Java 高<br>    •    用：</p>
 <p>top -H -p <pid></pid></p>
 <p>找线程 → 再用 jstack</p>
 <p>⸻</p>
 <p>🔥 PostgreSQL（你最近就老在搞这个 😄）</p>
 <figure class="highlight sql"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="keyword">SELECT</span> pid, query, state</span><br><span class="line"><span class="keyword">FROM</span> pg_stat_activity</span><br><span class="line"><span class="keyword">WHERE</span> state <span class="operator">!=</span> <span class="string">&#x27;idle&#x27;</span>;</span><br></pre></td></tr></table></figure>
-
 <p>配合系统：</p>
 <p><code>pidstat -u -p $(pgrep postgres) 1</code></p>
 <p>⸻</p>
-<p>🔥 Go 程序<br>	•	大概率是：<br>	•	死循环<br>	•	goroutine 泄露<br>	•	GC 抖动<br>	•	可以临时加：</p>
+<p>🔥 Go 程序<br>    •    大概率是：<br>    •    死循环<br>    •    goroutine 泄露<br>    •    GC 抖动<br>    •    可以临时加：</p>
 <p><code>curl http://localhost:6060/debug/pprof/profile?seconds=30 &gt; cpu.pprof</code></p>
 <p>⸻</p>
 <p>八、我给你一个最省事组合</p>
@@ -1008,7 +1010,7 @@
 <p>这三样，99% 的 CPU 问题都能破案</p>
 <p>⸻</p>
 <p>九、下一步我可以直接帮你“对症下药”</p>
-<p>你可以直接告诉我其中一个👇<br>	•	CPU 高的时候 top 里看到的进程名<br>	•	是 Java &#x2F; PostgreSQL &#x2F; Go &#x2F; Node<br>	•	是 us 高 &#x2F; sy 高 &#x2F; wa 高</p>
+<p>你可以直接告诉我其中一个👇<br>    •    CPU 高的时候 top 里看到的进程名<br>    •    是 Java / PostgreSQL / Go / Node<br>    •    是 us 高 / sy 高 / wa 高</p>
 
       
     </div>

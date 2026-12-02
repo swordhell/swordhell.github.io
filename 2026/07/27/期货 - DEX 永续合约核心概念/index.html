@@ -231,47 +231,50 @@
 <p>交易本质上由两个独立维度交织而成：</p>
 <ul>
 <li><strong>方向（Side）</strong>：<code>Buy</code>（买入）与 <code>Sell</code>（卖出）</li>
-<li><strong>动作（Action）</strong>：<code>Open</code>（开仓 &#x2F; 建立风险敞口）与 <code>Close</code>（平仓 &#x2F; 对冲消除敞口）</li>
+<li><strong>动作（Action）</strong>：<code>Open</code>（开仓 / 建立风险敞口）与 <code>Close</code>（平仓 / 对冲消除敞口）</li>
 </ul>
 <p>理解了这四种组合及其在底层引擎中的状态转移逻辑，就真正掌握了永续合约最核心的底座。</p>
 <span id="more"></span>
-
 <hr>
 <h2 id="一、-核心操作维度矩阵"><a href="#一、-核心操作维度矩阵" class="headerlink" title="一、 核心操作维度矩阵"></a>一、 核心操作维度矩阵</h2><p>将“交易方向”与“交易动作”组合，即可得到标准交易系统的四种核心订单指令：</p>
+<div class="table-container">
 <table>
 <thead>
 <tr>
-<th align="left">操作指令 (Order Action)</th>
-<th align="left">交易动作</th>
-<th align="left">对应建立 &#x2F; 关闭的仓位</th>
-<th align="left">说明与操作意图</th>
+<th style="text-align:left">操作指令 (Order Action)</th>
+<th style="text-align:left">交易动作</th>
+<th style="text-align:left">对应建立 / 关闭的仓位</th>
+<th style="text-align:left">说明与操作意图</th>
 </tr>
 </thead>
-<tbody><tr>
-<td align="left"><strong><code>buy_open</code></strong></td>
-<td align="left">买入开仓</td>
-<td align="left"><strong>建立多头 (Long)</strong></td>
-<td align="left">看涨标的，买入资产建立正向敞口</td>
+<tbody>
+<tr>
+<td style="text-align:left"><strong><code>buy_open</code></strong></td>
+<td style="text-align:left">买入开仓</td>
+<td style="text-align:left"><strong>建立多头 (Long)</strong></td>
+<td style="text-align:left">看涨标的，买入资产建立正向敞口</td>
 </tr>
 <tr>
-<td align="left"><strong><code>sell_open</code></strong></td>
-<td align="left">卖出开仓</td>
-<td align="left"><strong>建立空头 (Short)</strong></td>
-<td align="left">看跌标的，借入资产卖出建立负向敞口</td>
+<td style="text-align:left"><strong><code>sell_open</code></strong></td>
+<td style="text-align:left">卖出开仓</td>
+<td style="text-align:left"><strong>建立空头 (Short)</strong></td>
+<td style="text-align:left">看跌标的，借入资产卖出建立负向敞口</td>
 </tr>
 <tr>
-<td align="left"><strong><code>sell_close</code></strong></td>
-<td align="left">卖出平仓</td>
-<td align="left"><strong>关闭多头</strong></td>
-<td align="left">卖出之前买入的多单，了结利润或止损</td>
+<td style="text-align:left"><strong><code>sell_close</code></strong></td>
+<td style="text-align:left">卖出平仓</td>
+<td style="text-align:left"><strong>关闭多头</strong></td>
+<td style="text-align:left">卖出之前买入的多单，了结利润或止损</td>
 </tr>
 <tr>
-<td align="left"><strong><code>buy_close</code></strong></td>
-<td align="left">买入平仓</td>
-<td align="left"><strong>关闭空头</strong></td>
-<td align="left">买回标的平掉之前的空单，结束空头风险</td>
+<td style="text-align:left"><strong><code>buy_close</code></strong></td>
+<td style="text-align:left">买入平仓</td>
+<td style="text-align:left"><strong>关闭空头</strong></td>
+<td style="text-align:left">买回标的平掉之前的空单，结束空头风险</td>
 </tr>
-</tbody></table>
+</tbody>
+</table>
+</div>
 <hr>
 <h2 id="二、-经典案例推演：用“石油现货”直观理解做空"><a href="#二、-经典案例推演：用“石油现货”直观理解做空" class="headerlink" title="二、 经典案例推演：用“石油现货”直观理解做空"></a>二、 经典案例推演：用“石油现货”直观理解做空</h2><p>很多人对“做多”容易理解（低买高卖），但常常难以直观感受“做空”的物理本质。</p>
 <h3 id="2-1-案例设定"><a href="#2-1-案例设定" class="headerlink" title="2.1 案例设定"></a>2.1 案例设定</h3><ul>
@@ -282,7 +285,7 @@
 <h3 id="2-2-执行流程"><a href="#2-2-执行流程" class="headerlink" title="2.2 执行流程"></a>2.2 执行流程</h3><ol>
 <li><p><strong>建立空仓（<code>sell_open</code>）</strong>：</p>
 <ul>
-<li>交易员执行 <code>sell_open 1 桶石油</code>（在期货&#x2F;DEX 合约中，不需要真正搬运一桶物理石油，而是建立一个虚拟空头头寸）。</li>
+<li>交易员执行 <code>sell_open 1 桶石油</code>（在期货/DEX 合约中，不需要真正搬运一桶物理石油，而是建立一个虚拟空头头寸）。</li>
 <li>此时交易员账户生成了 <strong>Short 1 桶</strong> 的仓位，锁定卖出基准价格：$120\ \text{USD}$。</li>
 </ul>
 </li>
@@ -295,7 +298,7 @@
 <li><p><strong>结束空头头寸（<code>buy_close</code>）</strong>：</p>
 <ul>
 <li>交易员执行 <code>buy_close 1 桶石油</code>，以 $60\ \text{USD}$ 的市价买入一笔等额反向头寸，冲销原有空头。</li>
-<li><strong>最终利润计算</strong>：<br>$$\text{盈亏 (PnL)} &#x3D; \text{卖出价格} - \text{买入价格} &#x3D; 120\ \text{USD} - 60\ \text{USD} &#x3D; +60\ \text{USD}$$</li>
+<li><strong>最终利润计算</strong>：<script type="math/tex; mode=display">\text{盈亏 (PnL)} = \text{卖出价格} - \text{买入价格} = 120\ \text{USD} - 60\ \text{USD} = +60\ \text{USD}</script></li>
 </ul>
 </li>
 </ol>
@@ -306,17 +309,13 @@
 </blockquote>
 <h3 id="核心本质剖析："><a href="#核心本质剖析：" class="headerlink" title="核心本质剖析："></a>核心本质剖析：</h3><ul>
 <li><strong>开空（<code>sell_open</code>）之后，你的仓位状态是负数（Short）</strong>：<br>在会计或资产负债表上，你相当于“预支”并卖出了标的资产，你的账户<strong>欠交易系统一个买入动作</strong>。</li>
-<li><strong>对冲平仓必须遵循“反向抵消”原则</strong>：<br>要消除对系统的标的负债、将仓位归零，你必须从市场上**“买回来”**。因此，平掉空头仓位所对应的动作必然是 <strong><code>buy_close</code>（买入以平仓）</strong>。</li>
+<li><strong>对冲平仓必须遵循“反向抵消”原则</strong>：<br>要消除对系统的标的负债、将仓位归零，你必须从市场上<strong>“买回来”</strong>。因此，平掉空头仓位所对应的动作必然是 <strong><code>buy_close</code>（买入以平仓）</strong>。</li>
 </ul>
 <h3 id="对比做多（Long）流程："><a href="#对比做多（Long）流程：" class="headerlink" title="对比做多（Long）流程："></a>对比做多（Long）流程：</h3><figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br></pre></td><td class="code"><pre><span class="line">【做多 Long】: </span><br><span class="line">  buy_open ($60买入开多)  ── 价格上涨至 $120 ──&gt;  sell_close ($120卖出平多)  =&gt;  净赚 $60</span><br><span class="line"></span><br><span class="line">【做空 Short】: </span><br><span class="line">  sell_open ($120卖出开空) ── 价格下跌至 $60 ──&gt;  buy_close ($60买入平空)   =&gt;  净赚 $60</span><br></pre></td></tr></table></figure>
-
 <hr>
-<h2 id="四、-核心数学认知：带符号仓位流转模型（Signed-Position）"><a href="#四、-核心数学认知：带符号仓位流转模型（Signed-Position）" class="headerlink" title="四、 核心数学认知：带符号仓位流转模型（Signed Position）"></a>四、 核心数学认知：带符号仓位流转模型（Signed Position）</h2><p>在高性能交易撮合系统或智能合约内部，无需为“多头”和“空头”设计两套复杂账本，通常使用**带符号的数值（Signed Number）**来统一建模：</p>
+<h2 id="四、-核心数学认知：带符号仓位流转模型（Signed-Position）"><a href="#四、-核心数学认知：带符号仓位流转模型（Signed-Position）" class="headerlink" title="四、 核心数学认知：带符号仓位流转模型（Signed Position）"></a>四、 核心数学认知：带符号仓位流转模型（Signed Position）</h2><p>在高性能交易撮合系统或智能合约内部，无需为“多头”和“空头”设计两套复杂账本，通常使用<strong>带符号的数值（Signed Number）</strong>来统一建模：</p>
 <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">              [ 0 (空仓状态) ]</span><br><span class="line">              ↗              ↖</span><br><span class="line">  buy_open (+1)              buy_close (+1)</span><br><span class="line">           /                    \</span><br><span class="line">[ +1 (多头 Long) ]            [ -1 (空头 Short) ]</span><br><span class="line">           \                    /</span><br><span class="line">  sell_close (-1)            sell_open (-1)</span><br><span class="line">              ↘              ↗</span><br><span class="line">              [ 0 (空仓状态) ]</span><br></pre></td></tr></table></figure>
-
-<h3 id="1-多头生命周期"><a href="#1-多头生命周期" class="headerlink" title="1. 多头生命周期"></a>1. 多头生命周期</h3><p>$$\text{初始仓位: } 0 \xrightarrow{+\ 1\ (\text{buy_open})} +1 \xrightarrow{-\ 1\ (\text{sell_close})} 0$$</p>
-<h3 id="2-空头生命周期"><a href="#2-空头生命周期" class="headerlink" title="2. 空头生命周期"></a>2. 空头生命周期</h3><p>$$\text{初始仓位: } 0 \xrightarrow{-\ 1\ (\text{sell_open})} -1 \xrightarrow{+\ 1\ (\text{buy_close})} 0$$</p>
-<blockquote>
+<h3 id="1-多头生命周期"><a href="#1-多头生命周期" class="headerlink" title="1. 多头生命周期"></a>1. 多头生命周期</h3><script type="math/tex; mode=display">\text{初始仓位: } 0 \xrightarrow{+\ 1\ (\text{buy\_open})} +1 \xrightarrow{-\ 1\ (\text{sell\_close})} 0</script><h3 id="2-空头生命周期"><a href="#2-空头生命周期" class="headerlink" title="2. 空头生命周期"></a>2. 空头生命周期</h3><script type="math/tex; mode=display">\text{初始仓位: } 0 \xrightarrow{-\ 1\ (\text{sell\_open})} -1 \xrightarrow{+\ 1\ (\text{buy\_close})} 0</script><blockquote>
 <p><strong>关键规律</strong>：</p>
 <ul>
 <li>任何带有 <strong><code>open</code></strong> 的指令，其本质是<strong>拉大仓位绝对值</strong>（增加风险敞口）；</li>
@@ -330,26 +329,24 @@
 <li><strong>持仓（Position）</strong>：表示链上或账本上当前用户的<strong>实际敞口</strong>（拥有什么）。</li>
 </ul>
 <figure class="highlight json"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br></pre></td><td class="code"><pre><span class="line"><span class="comment">// 1. 用户提交订单: sell_open 1 BTC</span></span><br><span class="line"><span class="punctuation">&#123;</span></span><br><span class="line">  <span class="attr">&quot;order_type&quot;</span><span class="punctuation">:</span> <span class="string">&quot;MARKET&quot;</span><span class="punctuation">,</span></span><br><span class="line">  <span class="attr">&quot;action&quot;</span><span class="punctuation">:</span> <span class="string">&quot;sell_open&quot;</span><span class="punctuation">,</span></span><br><span class="line">  <span class="attr">&quot;symbol&quot;</span><span class="punctuation">:</span> <span class="string">&quot;BTC-USD-PERP&quot;</span><span class="punctuation">,</span></span><br><span class="line">  <span class="attr">&quot;size&quot;</span><span class="punctuation">:</span> <span class="number">1.0</span></span><br><span class="line"><span class="punctuation">&#125;</span></span><br><span class="line"></span><br><span class="line"><span class="comment">// 2. 撮合成交后，系统更新用户的 Position 状态</span></span><br><span class="line"><span class="punctuation">&#123;</span></span><br><span class="line">  <span class="attr">&quot;account&quot;</span><span class="punctuation">:</span> <span class="string">&quot;0xAbCd...1234&quot;</span><span class="punctuation">,</span></span><br><span class="line">  <span class="attr">&quot;symbol&quot;</span><span class="punctuation">:</span> <span class="string">&quot;BTC-USD-PERP&quot;</span><span class="punctuation">,</span></span><br><span class="line">  <span class="attr">&quot;side&quot;</span><span class="punctuation">:</span> <span class="string">&quot;SHORT&quot;</span><span class="punctuation">,</span></span><br><span class="line">  <span class="attr">&quot;size&quot;</span><span class="punctuation">:</span> <span class="number">1.0</span><span class="punctuation">,</span>           <span class="comment">// 仓位符号为负 (Short 1 BTC)</span></span><br><span class="line">  <span class="attr">&quot;entry_price&quot;</span><span class="punctuation">:</span> <span class="number">68000.0</span><span class="punctuation">,</span> <span class="comment">// 开仓均价</span></span><br><span class="line">  <span class="attr">&quot;leverage&quot;</span><span class="punctuation">:</span> <span class="number">10</span>          <span class="comment">// 杠杆倍数</span></span><br><span class="line"><span class="punctuation">&#125;</span></span><br></pre></td></tr></table></figure>
-
 <h3 id="5-2-浮动盈亏（Unrealized-PnL）公式"><a href="#5-2-浮动盈亏（Unrealized-PnL）公式" class="headerlink" title="5.2 浮动盈亏（Unrealized PnL）公式"></a>5.2 浮动盈亏（Unrealized PnL）公式</h3><p>衍生品引擎通过预言机（Oracle）推送的实时标记价格（Mark Price）持续计算未结盈亏：</p>
 <ul>
-<li><strong>多头头寸（Long PnL）</strong>：<br>$$\text{PnL} &#x3D; (\text{MarkPrice} - \text{EntryPrice}) \times \text{Size}$$</li>
-<li><strong>空头头寸（Short PnL）</strong>：<br>$$\text{PnL} &#x3D; (\text{EntryPrice} - \text{MarkPrice}) \times \text{Size}$$</li>
+<li><strong>多头头寸（Long PnL）</strong>：<script type="math/tex; mode=display">\text{PnL} = (\text{MarkPrice} - \text{EntryPrice}) \times \text{Size}</script></li>
+<li><strong>空头头寸（Short PnL）</strong>：<script type="math/tex; mode=display">\text{PnL} = (\text{EntryPrice} - \text{MarkPrice}) \times \text{Size}</script></li>
 </ul>
 <p>当用户后续发送 <code>buy_close</code> 交易时，系统结算已实现盈亏（Realized PnL），退还可用保证金并清空该标的的 Position。</p>
 <hr>
 <h2 id="六、-架构开发视角与记忆口诀"><a href="#六、-架构开发视角与记忆口诀" class="headerlink" title="六、 架构开发视角与记忆口诀"></a>六、 架构开发视角与记忆口诀</h2><p>对交易系统、对账中间件及量化交易系统研发而言，整个生命周期由五个阶段闭环驱动：</p>
 <figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">[ 用户意向订单 ] ── (Order) </span><br><span class="line">       ↓ </span><br><span class="line">[ 撮合 / 链上记账 ] ── (Trade Match &amp; Execution) </span><br><span class="line">       ↓ </span><br><span class="line">[ 状态机仓位更新 ] ── (Position State Machine: +1 / -1 / 0) </span><br><span class="line">       ↓ </span><br><span class="line">[ 实时标记价格驱动 ] ── (Oracle Price Feed) </span><br><span class="line">       ↓ </span><br><span class="line">[ 风险控制与结算退出 ] ── (Margin, PnL &amp; Settlement)</span><br></pre></td></tr></table></figure>
-
 <h3 id="🎯-终极速记口诀"><a href="#🎯-终极速记口诀" class="headerlink" title="🎯 终极速记口诀"></a>🎯 终极速记口诀</h3><ul>
 <li><strong>开仓增敞口</strong>：<ul>
-<li><code>buy_open</code> &#x3D; <strong>买入开多</strong></li>
-<li><code>sell_open</code> &#x3D; <strong>卖出开空</strong></li>
+<li><code>buy_open</code> = <strong>买入开多</strong></li>
+<li><code>sell_open</code> = <strong>卖出开空</strong></li>
 </ul>
 </li>
 <li><strong>平仓归零位</strong>：<ul>
-<li><code>sell_close</code> &#x3D; <strong>卖出平多</strong></li>
-<li><code>buy_close</code> &#x3D; <strong>买入平空</strong></li>
+<li><code>sell_close</code> = <strong>卖出平多</strong></li>
+<li><code>buy_close</code> = <strong>买入平空</strong></li>
 </ul>
 </li>
 </ul>
