@@ -359,331 +359,305 @@
         <h2 id="简介"><a href="#简介" class="headerlink" title="简介"></a>简介</h2><p>本篇系统整理三阶魔方的完整学习路径：从<strong>基础符号与手指手法</strong>，到适合零基础的<strong>层先法（LBL）</strong>，再到速拧主流解法 <strong>CFOP（Fridrich Method）</strong> 的 <strong>119 条标准公式</strong>（F2L 41 条 + OLL 57 条 + PLL 21 条）。所有 CFOP 公式均已通过 3×3 魔方程序验证，并与 <code>./cube/</code> 目录下的高精度图示一一对应。</p>
 <p><img src="/2024/07/26/cube/Rubik_cube.svg" alt="Rubik&#39;s-Cube"></p>
 <span id="more"></span>
+
 <blockquote>
-<p><strong>配色与朝向约定</strong>：全篇统一采用 WCA 标准西方配色，且以实战默认的<strong>底白顶黄</strong>为持握朝向——<strong>顶面 U = 黄色、底面 D = 白色、前面 F = 绿色、后面 B = 蓝色、右面 R = 橙色、左面 L = 红色</strong>。所有俯视图（OLL / PLL）的<strong>正下方均为前面（F 面）</strong>。</p>
+<p><strong>配色与朝向约定</strong>：全篇统一采用 WCA 标准西方配色，且以实战默认的<strong>底白顶黄</strong>为持握朝向——<strong>顶面 U &#x3D; 黄色、底面 D &#x3D; 白色、前面 F &#x3D; 绿色、后面 B &#x3D; 蓝色、右面 R &#x3D; 橙色、左面 L &#x3D; 红色</strong>。所有俯视图（OLL &#x2F; PLL）的<strong>正下方均为前面（F 面）</strong>。</p>
 </blockquote>
 <figure class="highlight txt"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">⬛⬛⬛⬜⬜⬜⬛⬛⬛⬛⬛⬛</span><br><span class="line">⬛⬛⬛⬜⬜⬜⬛⬛⬛⬛⬛⬛</span><br><span class="line">⬛⬛⬛⬜⬜⬜⬛⬛⬛⬛⬛⬛</span><br><span class="line">🟧🟧🟧🟩🟩🟩🟥🟥🟥🟦🟦🟦</span><br><span class="line">🟧🟧🟧🟩🟩🟩🟥🟥🟥🟦🟦🟦</span><br><span class="line">🟧🟧🟧🟩🟩🟩🟥🟥🟥🟦🟦🟦</span><br><span class="line">⬛⬛⬛🟨🟨🟨⬛⬛⬛⬛⬛⬛</span><br><span class="line">⬛⬛⬛🟨🟨🟨⬛⬛⬛⬛⬛⬛</span><br><span class="line">⬛⬛⬛🟨🟨🟨⬛⬛⬛⬛⬛⬛</span><br></pre></td></tr></table></figure>
+
 <h3 id="整体学习路线（从零入门到-Sub-20）"><a href="#整体学习路线（从零入门到-Sub-20）" class="headerlink" title="整体学习路线（从零入门到 Sub-20）"></a>整体学习路线（从零入门到 Sub-20）</h3><p>建议按以下顺序循序渐进，<strong>切忌一开始就死记硬背全部公式</strong>：</p>
-<div class="table-container">
 <table>
 <thead>
 <tr>
-<th style="text-align:left">阶段</th>
-<th style="text-align:left">目标内容</th>
-<th style="text-align:left">需掌握公式量</th>
-<th style="text-align:left">核心训练重点</th>
+<th align="left">阶段</th>
+<th align="left">目标内容</th>
+<th align="left">需掌握公式量</th>
+<th align="left">核心训练重点</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:left"><strong>入门：层先法 + 手法</strong></td>
-<td style="text-align:left">熟记字母符号、手指拨动（Fingertricks）与层先法</td>
-<td style="text-align:left">5 条基础公式</td>
-<td style="text-align:left">理解块与层的移动规律，养成正确的手指发力习惯</td>
+<tbody><tr>
+<td align="left"><strong>入门：层先法 + 手法</strong></td>
+<td align="left">熟记字母符号、手指拨动（Fingertricks）与层先法</td>
+<td align="left">5 条基础公式</td>
+<td align="left">理解块与层的移动规律，养成正确的手指发力习惯</td>
 </tr>
 <tr>
-<td style="text-align:left"><strong>进阶 1：CFOP 筑基</strong></td>
-<td style="text-align:left">底层白十字（Cross）</td>
-<td style="text-align:left">0 条新公式</td>
-<td style="text-align:left">学会 8 步内不翻面完成底十字，记住四色相对顺序</td>
+<td align="left"><strong>进阶 1：CFOP 筑基</strong></td>
+<td align="left">底层白十字（Cross）</td>
+<td align="left">0 条新公式</td>
+<td align="left">学会 8 步内不翻面完成底十字，记住四色相对顺序</td>
 </tr>
 <tr>
-<td style="text-align:left"><strong>进阶 2：理解 F2L + 两步顶层</strong></td>
-<td style="text-align:left">理解型 F2L + 两步法 OLL（10 条）+ 两步法 PLL（6 条）</td>
-<td style="text-align:left">16 条</td>
-<td style="text-align:left">理解「配对入槽」逻辑，用 16 条公式即可完整跑通 CFOP</td>
+<td align="left"><strong>进阶 2：理解 F2L + 两步顶层</strong></td>
+<td align="left">理解型 F2L + 两步法 OLL（10 条）+ 两步法 PLL（6 条）</td>
+<td align="left">16 条</td>
+<td align="left">理解「配对入槽」逻辑，用 16 条公式即可完整跑通 CFOP</td>
 </tr>
 <tr>
-<td style="text-align:left"><strong>进阶 3：完整 PLL</strong></td>
-<td style="text-align:left">补齐剩余 15 条 PLL（共 21 条）</td>
-<td style="text-align:left">+15 条（累计 31 条）</td>
-<td style="text-align:left">练习头灯与色条快速识别，顶层置换一步到位</td>
+<td align="left"><strong>进阶 3：完整 PLL</strong></td>
+<td align="left">补齐剩余 15 条 PLL（共 21 条）</td>
+<td align="left">+15 条（累计 31 条）</td>
+<td align="left">练习头灯与色条快速识别，顶层置换一步到位</td>
 </tr>
 <tr>
-<td style="text-align:left"><strong>进阶 4：完整 OLL &amp; 优化 F2L</strong></td>
-<td style="text-align:left">按形状分批学习全部 57 条 OLL + 41 条 F2L 提速手法</td>
-<td style="text-align:left">+88 条（全部 119 条）</td>
-<td style="text-align:left">减少整体转体（<code>y</code>/<code>y&#39;</code>），训练连贯观察（Lookahead）</td>
+<td align="left"><strong>进阶 4：完整 OLL &amp; 优化 F2L</strong></td>
+<td align="left">按形状分批学习全部 57 条 OLL + 41 条 F2L 提速手法</td>
+<td align="left">+88 条（全部 119 条）</td>
+<td align="left">减少整体转体（<code>y</code>&#x2F;<code>y&#39;</code>），训练连贯观察（Lookahead）</td>
 </tr>
-</tbody>
-</table>
-</div>
+</tbody></table>
 <hr>
 <h2 id="一、魔方公式字母符号大全（David-Singmaster-标记法）"><a href="#一、魔方公式字母符号大全（David-Singmaster-标记法）" class="headerlink" title="一、魔方公式字母符号大全（David Singmaster 标记法）"></a>一、魔方公式字母符号大全（David Singmaster 标记法）</h2><p>现代魔方公式普遍采用由数学家 David Singmaster 提出的标准标记法。</p>
 <p><img src="/2024/07/26/cube/david-singmaster.jpg" alt="David Singmaster"></p>
 <h3 id="1-1-六个基本面代号与标准配色"><a href="#1-1-六个基本面代号与标准配色" class="headerlink" title="1.1 六个基本面代号与标准配色"></a>1.1 六个基本面代号与标准配色</h3><p><img src="/2024/07/26/cube/notation_faces.png" alt="六个基本面与标准西方配色"></p>
-<div class="table-container">
 <table>
 <thead>
 <tr>
-<th style="text-align:center">字母</th>
-<th style="text-align:left">英文全称</th>
-<th style="text-align:left">中文含义</th>
-<th style="text-align:left">默认配色（底白顶黄）</th>
-<th style="text-align:left">记忆口诀</th>
+<th align="center">字母</th>
+<th align="left">英文全称</th>
+<th align="left">中文含义</th>
+<th align="left">默认配色（底白顶黄）</th>
+<th align="left">记忆口诀</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>U</strong></td>
-<td style="text-align:left">Up</td>
-<td style="text-align:left">顶面（上层）</td>
-<td style="text-align:left">黄色</td>
-<td style="text-align:left">朝上的一层</td>
+<tbody><tr>
+<td align="center"><strong>U</strong></td>
+<td align="left">Up</td>
+<td align="left">顶面（上层）</td>
+<td align="left">黄色</td>
+<td align="left">朝上的一层</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>D</strong></td>
-<td style="text-align:left">Down</td>
-<td style="text-align:left">底面（下层）</td>
-<td style="text-align:left">白色</td>
-<td style="text-align:left">朝下的一层</td>
+<td align="center"><strong>D</strong></td>
+<td align="left">Down</td>
+<td align="left">底面（下层）</td>
+<td align="left">白色</td>
+<td align="left">朝下的一层</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F</strong></td>
-<td style="text-align:left">Front</td>
-<td style="text-align:left">前面（前层）</td>
-<td style="text-align:left">绿色</td>
-<td style="text-align:left">正对自己的一层</td>
+<td align="center"><strong>F</strong></td>
+<td align="left">Front</td>
+<td align="left">前面（前层）</td>
+<td align="left">绿色</td>
+<td align="left">正对自己的一层</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>B</strong></td>
-<td style="text-align:left">Back</td>
-<td style="text-align:left">后面（后层）</td>
-<td style="text-align:left">蓝色</td>
-<td style="text-align:left">背对自己的一层</td>
+<td align="center"><strong>B</strong></td>
+<td align="left">Back</td>
+<td align="left">后面（后层）</td>
+<td align="left">蓝色</td>
+<td align="left">背对自己的一层</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>R</strong></td>
-<td style="text-align:left">Right</td>
-<td style="text-align:left">右面（右层）</td>
-<td style="text-align:left">橙色</td>
-<td style="text-align:left">右手边的一层</td>
+<td align="center"><strong>R</strong></td>
+<td align="left">Right</td>
+<td align="left">右面（右层）</td>
+<td align="left">橙色</td>
+<td align="left">右手边的一层</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>L</strong></td>
-<td style="text-align:left">Left</td>
-<td style="text-align:left">左面（左层）</td>
-<td style="text-align:left">红色</td>
-<td style="text-align:left">左手边的一层</td>
+<td align="center"><strong>L</strong></td>
+<td align="left">Left</td>
+<td align="left">左面（左层）</td>
+<td align="left">红色</td>
+<td align="left">左手边的一层</td>
 </tr>
-</tbody>
-</table>
-</div>
-<h3 id="1-2-基础单层转动（顺时针-90°-与逆时针-90°）"><a href="#1-2-基础单层转动（顺时针-90°-与逆时针-90°）" class="headerlink" title="1.2 基础单层转动（顺时针 90° 与逆时针 90°）"></a>1.2 基础单层转动（顺时针 90° 与逆时针 90°）</h3><p>判断顺/逆时针的<strong>唯一标准</strong>：想象眼睛<strong>正对着该面</strong>看过去，顺时针转 90° 记作单字母（如 <code>R</code>），逆时针转 90° 在字母后加撇号 <code>&#39;</code>（读作 prime，如 <code>R&#39;</code>）。</p>
+</tbody></table>
+<h3 id="1-2-基础单层转动（顺时针-90°-与逆时针-90°）"><a href="#1-2-基础单层转动（顺时针-90°-与逆时针-90°）" class="headerlink" title="1.2 基础单层转动（顺时针 90° 与逆时针 90°）"></a>1.2 基础单层转动（顺时针 90° 与逆时针 90°）</h3><p>判断顺&#x2F;逆时针的<strong>唯一标准</strong>：想象眼睛<strong>正对着该面</strong>看过去，顺时针转 90° 记作单字母（如 <code>R</code>），逆时针转 90° 在字母后加撇号 <code>&#39;</code>（读作 prime，如 <code>R&#39;</code>）。</p>
 <p><img src="/2024/07/26/cube/notation_basic_moves.png" alt="基础单层转动图例"></p>
-<div class="table-container">
 <table>
 <thead>
 <tr>
-<th style="text-align:center">符号</th>
-<th style="text-align:left">转动方向（相对持握视角）</th>
-<th style="text-align:left">常用指法提示</th>
+<th align="center">符号</th>
+<th align="left">转动方向（相对持握视角）</th>
+<th align="left">常用指法提示</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong><code>R</code></strong> / <strong><code>R&#39;</code></strong></td>
-<td style="text-align:left">右层向上推 / 右层向下拉</td>
-<td style="text-align:left">右手腕直接带动</td>
+<tbody><tr>
+<td align="center"><strong><code>R</code></strong> &#x2F; <strong><code>R&#39;</code></strong></td>
+<td align="left">右层向上推 &#x2F; 右层向下拉</td>
+<td align="left">右手腕直接带动</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong><code>L</code></strong> / <strong><code>L&#39;</code></strong></td>
-<td style="text-align:left">左层向下拉 / 左层向上推</td>
-<td style="text-align:left">注意 <code>L</code> 顺时针是<strong>向下</strong>（与 <code>R</code> 相反）</td>
+<td align="center"><strong><code>L</code></strong> &#x2F; <strong><code>L&#39;</code></strong></td>
+<td align="left">左层向下拉 &#x2F; 左层向上推</td>
+<td align="left">注意 <code>L</code> 顺时针是<strong>向下</strong>（与 <code>R</code> 相反）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong><code>U</code></strong> / <strong><code>U&#39;</code></strong></td>
-<td style="text-align:left">顶层向左拨 / 顶层向右拨</td>
-<td style="text-align:left">右食指拨 <code>U</code>，左食指拨 <code>U&#39;</code></td>
+<td align="center"><strong><code>U</code></strong> &#x2F; <strong><code>U&#39;</code></strong></td>
+<td align="left">顶层向左拨 &#x2F; 顶层向右拨</td>
+<td align="left">右食指拨 <code>U</code>，左食指拨 <code>U&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong><code>D</code></strong> / <strong><code>D&#39;</code></strong></td>
-<td style="text-align:left">底层向右拨 / 底层向左拨</td>
-<td style="text-align:left">左无名指推 <code>D</code>，右无名指推 <code>D&#39;</code></td>
+<td align="center"><strong><code>D</code></strong> &#x2F; <strong><code>D&#39;</code></strong></td>
+<td align="left">底层向右拨 &#x2F; 底层向左拨</td>
+<td align="left">左无名指推 <code>D</code>，右无名指推 <code>D&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong><code>F</code></strong> / <strong><code>F&#39;</code></strong></td>
-<td style="text-align:left">前层向右（顺时针）压 / 前层向左（逆时针）挑</td>
-<td style="text-align:left">右食指压 <code>F</code>，右拇指挑或左食指压 <code>F&#39;</code></td>
+<td align="center"><strong><code>F</code></strong> &#x2F; <strong><code>F&#39;</code></strong></td>
+<td align="left">前层向右（顺时针）压 &#x2F; 前层向左（逆时针）挑</td>
+<td align="left">右食指压 <code>F</code>，右拇指挑或左食指压 <code>F&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong><code>B</code></strong> / <strong><code>B&#39;</code></strong></td>
-<td style="text-align:left">后层向左转 / 后层向右转</td>
-<td style="text-align:left">右无名指或食指拨动</td>
+<td align="center"><strong><code>B</code></strong> &#x2F; <strong><code>B&#39;</code></strong></td>
+<td align="left">后层向左转 &#x2F; 后层向右转</td>
+<td align="left">右无名指或食指拨动</td>
 </tr>
-</tbody>
-</table>
-</div>
+</tbody></table>
 <h3 id="1-3-双步-180°-转动（数字-2）"><a href="#1-3-双步-180°-转动（数字-2）" class="headerlink" title="1.3 双步 180° 转动（数字 2）"></a>1.3 双步 180° 转动（数字 <code>2</code>）</h3><p><img src="/2024/07/26/cube/notation_double_moves.png" alt="180度双步转动图例"></p>
 <ul>
 <li>在任意字母后加 <strong><code>2</code></strong>（如 <code>R2</code>、<code>U2</code>、<code>F2</code>、<code>M2</code>），表示该层旋转 <strong>180°</strong>（连续转两次 90°）。</li>
 <li>几何结果上顺时针 180° 与逆时针 180° 完全相同；有时公式会写作 <code>U2&#39;</code> 或 <code>R2&#39;</code>，仅用于提示速拧时用<strong>左手或反方向双击发力</strong>以衔接前后手法。</li>
 </ul>
 <h3 id="1-4-双层宽转（Wide-Moves：小写字母或加-w）"><a href="#1-4-双层宽转（Wide-Moves：小写字母或加-w）" class="headerlink" title="1.4 双层宽转（Wide Moves：小写字母或加 w）"></a>1.4 双层宽转（Wide Moves：小写字母或加 <code>w</code>）</h3><p><img src="/2024/07/26/cube/notation_wide_moves.png" alt="双层宽转图例"></p>
-<div class="table-container">
 <table>
 <thead>
 <tr>
-<th style="text-align:center">符号（常见写法 / WCA 写法）</th>
-<th style="text-align:left">含义</th>
-<th style="text-align:left">方向基准</th>
+<th align="center">符号（常见写法 &#x2F; WCA 写法）</th>
+<th align="left">含义</th>
+<th align="left">方向基准</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong><code>r</code></strong> / <strong><code>Rw</code></strong></td>
-<td style="text-align:left">右侧两层一起转（右层 + 中层）</td>
-<td style="text-align:left">与 <code>R</code> 相同（<code>r&#39;</code> 逆时针）</td>
+<tbody><tr>
+<td align="center"><strong><code>r</code></strong> &#x2F; <strong><code>Rw</code></strong></td>
+<td align="left">右侧两层一起转（右层 + 中层）</td>
+<td align="left">与 <code>R</code> 相同（<code>r&#39;</code> 逆时针）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong><code>l</code></strong> / <strong><code>Lw</code></strong></td>
-<td style="text-align:left">左侧两层一起转（左层 + 中层）</td>
-<td style="text-align:left">与 <code>L</code> 相同（<code>l&#39;</code> 逆时针）</td>
+<td align="center"><strong><code>l</code></strong> &#x2F; <strong><code>Lw</code></strong></td>
+<td align="left">左侧两层一起转（左层 + 中层）</td>
+<td align="left">与 <code>L</code> 相同（<code>l&#39;</code> 逆时针）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong><code>u</code></strong> / <strong><code>Uw</code></strong></td>
-<td style="text-align:left">顶部两层一起转（顶层 + 中层）</td>
-<td style="text-align:left">与 <code>U</code> 相同（<code>u&#39;</code> 逆时针）</td>
+<td align="center"><strong><code>u</code></strong> &#x2F; <strong><code>Uw</code></strong></td>
+<td align="left">顶部两层一起转（顶层 + 中层）</td>
+<td align="left">与 <code>U</code> 相同（<code>u&#39;</code> 逆时针）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong><code>d</code></strong> / <strong><code>Dw</code></strong></td>
-<td style="text-align:left">底部两层一起转（底层 + 中层）</td>
-<td style="text-align:left">与 <code>D</code> 相同（<code>d&#39;</code> 逆时针）</td>
+<td align="center"><strong><code>d</code></strong> &#x2F; <strong><code>Dw</code></strong></td>
+<td align="left">底部两层一起转（底层 + 中层）</td>
+<td align="left">与 <code>D</code> 相同（<code>d&#39;</code> 逆时针）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong><code>f</code></strong> / <strong><code>Fw</code></strong></td>
-<td style="text-align:left">前侧两层一起转（前层 + 中层）</td>
-<td style="text-align:left">与 <code>F</code> 相同（<code>f&#39;</code> 逆时针）</td>
+<td align="center"><strong><code>f</code></strong> &#x2F; <strong><code>Fw</code></strong></td>
+<td align="left">前侧两层一起转（前层 + 中层）</td>
+<td align="left">与 <code>F</code> 相同（<code>f&#39;</code> 逆时针）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong><code>b</code></strong> / <strong><code>Bw</code></strong></td>
-<td style="text-align:left">后侧两层一起转（后层 + 中层）</td>
-<td style="text-align:left">与 <code>B</code> 相同（<code>b&#39;</code> 逆时针）</td>
+<td align="center"><strong><code>b</code></strong> &#x2F; <strong><code>Bw</code></strong></td>
+<td align="left">后侧两层一起转（后层 + 中层）</td>
+<td align="left">与 <code>B</code> 相同（<code>b&#39;</code> 逆时针）</td>
 </tr>
-</tbody>
-</table>
-</div>
+</tbody></table>
 <h3 id="1-5-中层转动（Slice-Moves：M、E、S）"><a href="#1-5-中层转动（Slice-Moves：M、E、S）" class="headerlink" title="1.5 中层转动（Slice Moves：M、E、S）"></a>1.5 中层转动（Slice Moves：<code>M</code>、<code>E</code>、<code>S</code>）</h3><p><img src="/2024/07/26/cube/notation_slice_moves.png" alt="中层转动图例"></p>
-<div class="table-container">
 <table>
 <thead>
 <tr>
-<th style="text-align:center">符号</th>
-<th style="text-align:left">英文来源</th>
-<th style="text-align:left">转动层位置</th>
-<th style="text-align:left">顺时针方向记忆法</th>
+<th align="center">符号</th>
+<th align="left">英文来源</th>
+<th align="left">转动层位置</th>
+<th align="left">顺时针方向记忆法</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong><code>M</code></strong></td>
-<td style="text-align:left">Middle</td>
-<td style="text-align:left">左右之间的竖直中层（L 与 R 之间）</td>
-<td style="text-align:left"><strong>跟 <code>L</code> 同向</strong>（向前下方拉）；<code>M&#39;</code> 则是向上推</td>
+<tbody><tr>
+<td align="center"><strong><code>M</code></strong></td>
+<td align="left">Middle</td>
+<td align="left">左右之间的竖直中层（L 与 R 之间）</td>
+<td align="left"><strong>跟 <code>L</code> 同向</strong>（向前下方拉）；<code>M&#39;</code> 则是向上推</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong><code>E</code></strong></td>
-<td style="text-align:left">Equatorial</td>
-<td style="text-align:left">上下之间的水平中层（U 与 D 之间）</td>
-<td style="text-align:left"><strong>跟 <code>D</code> 同向</strong>（向右转）</td>
+<td align="center"><strong><code>E</code></strong></td>
+<td align="left">Equatorial</td>
+<td align="left">上下之间的水平中层（U 与 D 之间）</td>
+<td align="left"><strong>跟 <code>D</code> 同向</strong>（向右转）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong><code>S</code></strong></td>
-<td style="text-align:left">Standing</td>
-<td style="text-align:left">前后之间的纵深中层（F 与 B 之间）</td>
-<td style="text-align:left"><strong>跟 <code>F</code> 同向</strong>（顺时针向右转）</td>
+<td align="center"><strong><code>S</code></strong></td>
+<td align="left">Standing</td>
+<td align="left">前后之间的纵深中层（F 与 B 之间）</td>
+<td align="left"><strong>跟 <code>F</code> 同向</strong>（顺时针向右转）</td>
 </tr>
-</tbody>
-</table>
-</div>
+</tbody></table>
 <h3 id="1-6-整体转体（Cube-Rotations：x、y、z）"><a href="#1-6-整体转体（Cube-Rotations：x、y、z）" class="headerlink" title="1.6 整体转体（Cube Rotations：x、y、z）"></a>1.6 整体转体（Cube Rotations：<code>x</code>、<code>y</code>、<code>z</code>）</h3><p><img src="/2024/07/26/cube/notation_rotations.png" alt="整体转体图例"></p>
-<div class="table-container">
 <table>
 <thead>
 <tr>
-<th style="text-align:center">符号</th>
-<th style="text-align:left">含义</th>
-<th style="text-align:left">方向记忆法</th>
+<th align="center">符号</th>
+<th align="left">含义</th>
+<th align="left">方向记忆法</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong><code>x</code></strong> / <strong><code>x&#39;</code></strong></td>
-<td style="text-align:left">整个魔方绕左右轴翻转</td>
-<td style="text-align:left"><strong>跟 <code>R</code> 同向</strong>：<code>x</code> 把前面翻到顶面，<code>x&#39;</code> 把顶面翻到前面</td>
+<tbody><tr>
+<td align="center"><strong><code>x</code></strong> &#x2F; <strong><code>x&#39;</code></strong></td>
+<td align="left">整个魔方绕左右轴翻转</td>
+<td align="left"><strong>跟 <code>R</code> 同向</strong>：<code>x</code> 把前面翻到顶面，<code>x&#39;</code> 把顶面翻到前面</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong><code>y</code></strong> / <strong><code>y&#39;</code></strong></td>
-<td style="text-align:left">整个魔方绕上下轴水平旋转</td>
-<td style="text-align:left"><strong>跟 <code>U</code> 同向</strong>：<code>y</code> 把右面转到前面，<code>y&#39;</code> 把左面转到前面</td>
+<td align="center"><strong><code>y</code></strong> &#x2F; <strong><code>y&#39;</code></strong></td>
+<td align="left">整个魔方绕上下轴水平旋转</td>
+<td align="left"><strong>跟 <code>U</code> 同向</strong>：<code>y</code> 把右面转到前面，<code>y&#39;</code> 把左面转到前面</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong><code>z</code></strong> / <strong><code>z&#39;</code></strong></td>
-<td style="text-align:left">整个魔方绕前后轴侧滚</td>
-<td style="text-align:left"><strong>跟 <code>F</code> 同向</strong>：<code>z</code> 把顶面滚到右面，<code>z&#39;</code> 把顶面滚到左面</td>
+<td align="center"><strong><code>z</code></strong> &#x2F; <strong><code>z&#39;</code></strong></td>
+<td align="left">整个魔方绕前后轴侧滚</td>
+<td align="left"><strong>跟 <code>F</code> 同向</strong>：<code>z</code> 把顶面滚到右面，<code>z&#39;</code> 把顶面滚到左面</td>
 </tr>
-</tbody>
-</table>
-</div>
+</tbody></table>
 <h3 id="1-7-括号分组与高频基础手法（Triggers）"><a href="#1-7-括号分组与高频基础手法（Triggers）" class="headerlink" title="1.7 括号分组与高频基础手法（Triggers）"></a>1.7 括号分组与高频基础手法（Triggers）</h3><p>公式中的圆括号 <code>(...)</code> 不改变任何转动含义，仅用于把长公式拆分成流畅的<strong>基础手法组合</strong>，大幅降低记忆难度：</p>
-<div class="table-container">
 <table>
 <thead>
 <tr>
-<th style="text-align:left">手法名称</th>
-<th style="text-align:left">公式片段</th>
-<th style="text-align:left">常见出现位置</th>
+<th align="left">手法名称</th>
+<th align="left">公式片段</th>
+<th align="left">常见出现位置</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:left"><strong>Sexy Move（上勾下回）</strong></td>
-<td style="text-align:left"><code>(R U R&#39; U&#39;)</code></td>
-<td style="text-align:left">大量 F2L、OLL（如 OLL 33/45/48）、PLL（如 T/Jb/Y）</td>
+<tbody><tr>
+<td align="left"><strong>Sexy Move（上勾下回）</strong></td>
+<td align="left"><code>(R U R&#39; U&#39;)</code></td>
+<td align="left">大量 F2L、OLL（如 OLL 33&#x2F;45&#x2F;48）、PLL（如 T&#x2F;Jb&#x2F;Y）</td>
 </tr>
 <tr>
-<td style="text-align:left"><strong>Reverse Sexy（勾上回下）</strong></td>
-<td style="text-align:left"><code>(U R U&#39; R&#39;)</code></td>
-<td style="text-align:left">F2L 入槽与 OLL 变体</td>
+<td align="left"><strong>Reverse Sexy（勾上回下）</strong></td>
+<td align="left"><code>(U R U&#39; R&#39;)</code></td>
+<td align="left">F2L 入槽与 OLL 变体</td>
 </tr>
 <tr>
-<td style="text-align:left"><strong>Sledgehammer（大锤）</strong></td>
-<td style="text-align:left"><code>(R&#39; F R F&#39;)</code></td>
-<td style="text-align:left">F2L 翻棱入槽、OLL 33/1/17/38、PLL Y</td>
+<td align="left"><strong>Sledgehammer（大锤）</strong></td>
+<td align="left"><code>(R&#39; F R F&#39;)</code></td>
+<td align="left">F2L 翻棱入槽、OLL 33&#x2F;1&#x2F;17&#x2F;38、PLL Y</td>
 </tr>
 <tr>
-<td style="text-align:left"><strong>Hedgeslammer（反大锤）</strong></td>
-<td style="text-align:left"><code>(F R&#39; F&#39; R)</code></td>
-<td style="text-align:left">F2L 免换手入槽</td>
+<td align="left"><strong>Hedgeslammer（反大锤）</strong></td>
+<td align="left"><code>(F R&#39; F&#39; R)</code></td>
+<td align="left">F2L 免换手入槽</td>
 </tr>
 <tr>
-<td style="text-align:left"><strong>Sune（小鱼1）</strong></td>
-<td style="text-align:left"><code>(R U R&#39; U R U2 R&#39;)</code></td>
-<td style="text-align:left">OLL 27 及多条组合 OLL</td>
+<td align="left"><strong>Sune（小鱼1）</strong></td>
+<td align="left"><code>(R U R&#39; U R U2 R&#39;)</code></td>
+<td align="left">OLL 27 及多条组合 OLL</td>
 </tr>
-</tbody>
-</table>
-</div>
+</tbody></table>
 <hr>
 <h2 id="二、速拧基本功：手指拨动手法（Fingertricks）"><a href="#二、速拧基本功：手指拨动手法（Fingertricks）" class="headerlink" title="二、速拧基本功：手指拨动手法（Fingertricks）"></a>二、速拧基本功：手指拨动手法（Fingertricks）</h2><p>想要转得“丝滑”，核心秘密只有两个字：<strong>“拨”</strong>——不是靠手掌去“抓”和“拧”，而是靠手指的<strong>瞬间发力（Fingertricks）</strong>，手掌始终像支架一样稳稳握住中层。</p>
 <h3 id="2-1-常用四层标准指法"><a href="#2-1-常用四层标准指法" class="headerlink" title="2.1 常用四层标准指法"></a>2.1 常用四层标准指法</h3><ul>
-<li><strong>顶层手法（<code>U</code> / <code>U&#39;</code> / <code>U2</code>）——出现频率最高</strong><ul>
+<li><strong>顶层手法（<code>U</code> &#x2F; <code>U&#39;</code> &#x2F; <code>U2</code>）——出现频率最高</strong><ul>
 <li><code>U</code>（顺时针）：<strong>右手食指</strong>勾住右上角后侧，向左弹拨。</li>
 <li><code>U&#39;</code>（逆时针）：<strong>左手食指</strong>勾住左上角后侧，向右弹拨。</li>
 <li><code>U2</code>（转 180°）：食指先拨一下，中指紧跟着再拨一下（类似双击鼠标）。</li>
 </ul>
 </li>
-<li><strong>右侧手法（<code>R</code> / <code>R&#39;</code>）——力量来源</strong><ul>
-<li>右手大拇指与中指、无名指捏住右侧面，手腕向上/向下翻转 90°。</li>
+<li><strong>右侧手法（<code>R</code> &#x2F; <code>R&#39;</code>）——力量来源</strong><ul>
+<li>右手大拇指与中指、无名指捏住右侧面，手腕向上&#x2F;向下翻转 90°。</li>
 <li><strong>技巧</strong>：做 <code>R</code> 时大拇指放在正前方；做 <code>R&#39;</code> 时大拇指顺势滑到底部。</li>
 </ul>
 </li>
-<li><strong>前面手法（<code>F</code> / <code>F&#39;</code>）</strong><ul>
+<li><strong>前面手法（<code>F</code> &#x2F; <code>F&#39;</code>）</strong><ul>
 <li><code>F</code>（顺时针）：<strong>右手食指</strong>向下压拨。</li>
 <li><code>F&#39;</code>（逆时针）：<strong>右手大拇指</strong>由下往上挑（或左手食指下压）。</li>
 </ul>
 </li>
-<li><strong>底层手法（<code>D</code> / <code>D&#39;</code>）</strong><ul>
+<li><strong>底层手法（<code>D</code> &#x2F; <code>D&#39;</code>）</strong><ul>
 <li><code>D</code>（顺时针）：<strong>左手无名指</strong>勾住左下角后侧，向右拨。</li>
 <li><code>D&#39;</code>（逆时针）：<strong>右手无名指</strong>勾住右下角后侧，向左拨。</li>
 </ul>
@@ -716,7 +690,7 @@
 <ol>
 <li><strong>黄色十字</strong>：不管顶层有多少黄色，重复公式 <code>F R U R&#39; U&#39; F&#39;</code>，直到出现黄色十字。</li>
 <li><strong>黄色面全齐</strong>：使用小鱼公式 <code>R U R&#39; U R U2 R&#39;</code>，把顶面全部翻成黄色。</li>
-<li><strong>角块对齐</strong>：找出一对颜色相同的角块（头灯/眼睛）放在左侧（若四面都没有则先做一次），使用公式 <code>R U2 R&#39; U&#39; R U2 L&#39; U R&#39; U&#39; L</code>（也可用 CFOP 中的 <strong>PLL T</strong> 或 <strong>PLL Aa</strong> 替代）。</li>
+<li><strong>角块对齐</strong>：找出一对颜色相同的角块（头灯&#x2F;眼睛）放在左侧（若四面都没有则先做一次），使用公式 <code>R U2 R&#39; U&#39; R U2 L&#39; U R&#39; U&#39; L</code>（也可用 CFOP 中的 <strong>PLL T</strong> 或 <strong>PLL Aa</strong> 替代）。</li>
 <li><strong>棱块归位（最后复原）</strong>：将已对齐的一面放在后方，使用公式 <code>R U&#39; R U R U R U&#39; R&#39; U&#39; R2</code>（逆时针三棱换，若未复原则再做一次）。</li>
 </ol>
 <blockquote>
@@ -724,363 +698,335 @@
 </blockquote>
 <hr>
 <h2 id="四、进阶速拧：CFOP-完整体系（119-条标准公式）"><a href="#四、进阶速拧：CFOP-完整体系（119-条标准公式）" class="headerlink" title="四、进阶速拧：CFOP 完整体系（119 条标准公式）"></a>四、进阶速拧：CFOP 完整体系（119 条标准公式）</h2><p><strong>CFOP</strong>（由 <strong>Cross</strong>、<strong>F2L</strong>、<strong>OLL</strong>、<strong>PLL</strong> 四个步骤组成，又称 Fridrich Method）是当前三阶魔方速拧的主流方法。</p>
-<h3 id="4-1-Cross（底层十字）核心技巧"><a href="#4-1-Cross（底层十字）核心技巧" class="headerlink" title="4.1 Cross（底层十字）核心技巧"></a>4.1 Cross（底层十字）核心技巧</h3><p>Cross 的目标是在<strong>底面（D 面）</strong>拼出白色十字，同时保证 4 个白色棱块的侧面颜色分别与前、右、后、左四个中心块对齐。绝大多数打乱状态都可以在 <strong>8 步以内</strong>完成底十字。</p>
+<h3 id="4-1-Cross（底层十字）核心技巧"><a href="#4-1-Cross（底层十字）核心技巧" class="headerlink" title="4.1 Cross（底层十字）核心技巧"></a>4.1 Cross（底层十字）核心技巧</h3><p>Cross 的目标是在**底面（D 面）**拼出白色十字，同时保证 4 个白色棱块的侧面颜色分别与前、右、后、左四个中心块对齐。绝大多数打乱状态都可以在 <strong>8 步以内</strong>完成底十字。</p>
 <p><img src="/2024/07/26/cube/cross_goal_and_order.png" alt="Cross目标与相对颜色顺序"></p>
 <p><img src="/2024/07/26/cube/cross_good_bad_edge.png" alt="好棱与坏棱对比"></p>
 <h4 id="实战-4-大核心原则"><a href="#实战-4-大核心原则" class="headerlink" title="实战 4 大核心原则"></a>实战 4 大核心原则</h4><ol>
 <li><strong>始终在底面做十字</strong>：不要在顶面拼好白十字再翻下来，直接底白朝下操作，省去整体翻转，且做完十字立刻能无缝观察第一组 F2L。</li>
-<li><strong>牢记相对色序，先拼相对再统一对齐</strong>：顶黄底白俯视时，侧面顺时针顺序固定为 <strong>蓝 → 橙 → 绿 → 红</strong>（对立色为绿↔蓝、红↔橙）。只需按正确相对位置把 4 个白棱放入底层，最后用一步 <code>D</code> / <code>D&#39;</code> / <code>D2</code> 统一对齐中心块即可。</li>
+<li><strong>牢记相对色序，先拼相对再统一对齐</strong>：顶黄底白俯视时，侧面顺时针顺序固定为 <strong>蓝 → 橙 → 绿 → 红</strong>（对立色为绿↔蓝、红↔橙）。只需按正确相对位置把 4 个白棱放入底层，最后用一步 <code>D</code> &#x2F; <code>D&#39;</code> &#x2F; <code>D2</code> 统一对齐中心块即可。</li>
 <li><strong>区分好棱与坏棱</strong>：能用 1 步（如 <code>F2</code>、<code>R&#39;</code>、<code>L</code>）直接归入底层的叫<strong>好棱（Good Edge）</strong>；色向翻转无法一步入底的叫<strong>坏棱（Bad Edge）</strong>，需先转到相邻侧面（如 <code>U&#39; R&#39; F R</code>）再入底，实战中可利用好棱的转动顺带把坏棱「踢」成好棱。</li>
 <li><strong>15 秒观察期盲拧训练</strong>：练习阶段在转动前先在脑中规划好全部 4 个棱块的路线，尝试闭眼完成 Cross，这是突破 20 秒的关键分水岭。</li>
 </ol>
 <hr>
 <h3 id="4-2-F2L（First-Two-Layers，前两层全-41-条标准公式）"><a href="#4-2-F2L（First-Two-Layers，前两层全-41-条标准公式）" class="headerlink" title="4.2 F2L（First Two Layers，前两层全 41 条标准公式）"></a>4.2 F2L（First Two Layers，前两层全 41 条标准公式）</h3><p>F2L 将底层角块与中层棱块<strong>配对后同时入槽</strong>，重复 4 次即可完成前两层。以下 41 条标准情况均以 <strong>前右槽（FR 槽：白-绿-橙角块 + 绿-橙棱块）</strong> 为目标槽位；图示中已复原的底十字与其余三组槽位做柔和淡化处理，目标角棱块以高饱和度高亮显示。</p>
-<h4 id="4-2-1-基础入槽（共-4-条）"><a href="#4-2-1-基础入槽（共-4-条）" class="headerlink" title="4.2.1 基础入槽（共 4 条）"></a>4.2.1 基础入槽（共 4 条）</h4><div class="table-container">
-<table>
+<h4 id="4-2-1-基础入槽（共-4-条）"><a href="#4-2-1-基础入槽（共-4-条）" class="headerlink" title="4.2.1 基础入槽（共 4 条）"></a>4.2.1 基础入槽（共 4 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:center">图示（目标槽：FR 前右）</th>
-<th style="text-align:left">标准公式</th>
-<th style="text-align:left">理解与手法要点</th>
+<th align="center">编号</th>
+<th align="center">图示（目标槽：FR 前右）</th>
+<th align="left">标准公式</th>
+<th align="left">理解与手法要点</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>F2L 01</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_01.png" alt="F2L 01"></td>
-<td style="text-align:left"><code>U (R U&#39; R&#39;)</code></td>
-<td style="text-align:left">标准三步直接入槽</td>
+<tbody><tr>
+<td align="center"><strong>F2L 01</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_01.png" alt="F2L 01"></td>
+<td align="left"><code>U (R U&#39; R&#39;)</code></td>
+<td align="left">标准三步直接入槽</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 02</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_02.png" alt="F2L 02"></td>
-<td style="text-align:left"><code>y&#39; U&#39; (R&#39; U R)</code></td>
-<td style="text-align:left">换手左手/镜像直接入槽（可免换手 <code>F R&#39; F&#39; R</code>）</td>
+<td align="center"><strong>F2L 02</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_02.png" alt="F2L 02"></td>
+<td align="left"><code>y&#39; U&#39; (R&#39; U R)</code></td>
+<td align="left">换手左手&#x2F;镜像直接入槽（可免换手 <code>F R&#39; F&#39; R</code>）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 03</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_03.png" alt="F2L 03"></td>
-<td style="text-align:left"><code>y&#39; (R&#39; U&#39; R)</code></td>
-<td style="text-align:left">三步直接入槽（可免换手 <code>F&#39; U&#39; F</code>）</td>
+<td align="center"><strong>F2L 03</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_03.png" alt="F2L 03"></td>
+<td align="left"><code>y&#39; (R&#39; U&#39; R)</code></td>
+<td align="left">三步直接入槽（可免换手 <code>F&#39; U&#39; F</code>）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 04</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_04.png" alt="F2L 04"></td>
-<td style="text-align:left"><code>(R U R&#39;)</code></td>
-<td style="text-align:left">最基础三步入槽</td>
+<td align="center"><strong>F2L 04</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_04.png" alt="F2L 04"></td>
+<td align="left"><code>(R U R&#39;)</code></td>
+<td align="left">最基础三步入槽</td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-2-2-顶层分离（顶色异色）（共-6-条）"><a href="#4-2-2-顶层分离（顶色异色）（共-6-条）" class="headerlink" title="4.2.2 顶层分离（顶色异色）（共 6 条）"></a>4.2.2 顶层分离（顶色异色）（共 6 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-2-2-顶层分离（顶色异色）（共-6-条）"><a href="#4-2-2-顶层分离（顶色异色）（共-6-条）" class="headerlink" title="4.2.2 顶层分离（顶色异色）（共 6 条）"></a>4.2.2 顶层分离（顶色异色）（共 6 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:center">图示（目标槽：FR 前右）</th>
-<th style="text-align:left">标准公式</th>
-<th style="text-align:left">理解与手法要点</th>
+<th align="center">编号</th>
+<th align="center">图示（目标槽：FR 前右）</th>
+<th align="left">标准公式</th>
+<th align="left">理解与手法要点</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>F2L 05</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_05.png" alt="F2L 05"></td>
-<td style="text-align:left"><code>U&#39; (R U R&#39;) U2 (R U&#39; R&#39;)</code></td>
-<td style="text-align:left">藏角配对后直接入槽</td>
+<tbody><tr>
+<td align="center"><strong>F2L 05</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_05.png" alt="F2L 05"></td>
+<td align="left"><code>U&#39; (R U R&#39;) U2 (R U&#39; R&#39;)</code></td>
+<td align="left">藏角配对后直接入槽</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 06</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_06.png" alt="F2L 06"></td>
-<td style="text-align:left"><code>y&#39; U (R&#39; U&#39; R) U2 (R&#39; U R)</code></td>
-<td style="text-align:left">镜像藏角配对入槽</td>
+<td align="center"><strong>F2L 06</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_06.png" alt="F2L 06"></td>
+<td align="left"><code>y&#39; U (R&#39; U&#39; R) U2 (R&#39; U R)</code></td>
+<td align="left">镜像藏角配对入槽</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 07</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_07.png" alt="F2L 07"></td>
-<td style="text-align:left"><code>U&#39; (R U2 R&#39;) U2 (R U&#39; R&#39;)</code></td>
-<td style="text-align:left">远距离藏角配对</td>
+<td align="center"><strong>F2L 07</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_07.png" alt="F2L 07"></td>
+<td align="left"><code>U&#39; (R U2 R&#39;) U2 (R U&#39; R&#39;)</code></td>
+<td align="left">远距离藏角配对</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 08</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_08.png" alt="F2L 08"></td>
-<td style="text-align:left"><code>y&#39; U (R&#39; U2 R) U2 (R&#39; U R)</code></td>
-<td style="text-align:left">镜像远距离藏角配对</td>
+<td align="center"><strong>F2L 08</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_08.png" alt="F2L 08"></td>
+<td align="left"><code>y&#39; U (R&#39; U2 R) U2 (R&#39; U R)</code></td>
+<td align="left">镜像远距离藏角配对</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 09</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_09.png" alt="F2L 09"></td>
-<td style="text-align:left"><code>y&#39; U (R&#39; U&#39; R) U&#39; (R&#39; U&#39; R)</code></td>
-<td style="text-align:left">棱块在后侧，藏角配对（免换手：<code>U&#39; R U&#39; R&#39; U F&#39; U&#39; F</code>）</td>
+<td align="center"><strong>F2L 09</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_09.png" alt="F2L 09"></td>
+<td align="left"><code>y&#39; U (R&#39; U&#39; R) U&#39; (R&#39; U&#39; R)</code></td>
+<td align="left">棱块在后侧，藏角配对（免换手：<code>U&#39; R U&#39; R&#39; U F&#39; U&#39; F</code>）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 10</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_10.png" alt="F2L 10"></td>
-<td style="text-align:left"><code>U&#39; (R U R&#39;) U (R U R&#39;)</code></td>
-<td style="text-align:left">棱块在左侧，藏角后标配入槽</td>
+<td align="center"><strong>F2L 10</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_10.png" alt="F2L 10"></td>
+<td align="left"><code>U&#39; (R U R&#39;) U (R U R&#39;)</code></td>
+<td align="left">棱块在左侧，藏角后标配入槽</td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-2-3-顶层相连-同色（共-6-条）"><a href="#4-2-3-顶层相连-同色（共-6-条）" class="headerlink" title="4.2.3 顶层相连/同色（共 6 条）"></a>4.2.3 顶层相连/同色（共 6 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-2-3-顶层相连-同色（共-6-条）"><a href="#4-2-3-顶层相连-同色（共-6-条）" class="headerlink" title="4.2.3 顶层相连&#x2F;同色（共 6 条）"></a>4.2.3 顶层相连&#x2F;同色（共 6 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:center">图示（目标槽：FR 前右）</th>
-<th style="text-align:left">标准公式</th>
-<th style="text-align:left">理解与手法要点</th>
+<th align="center">编号</th>
+<th align="center">图示（目标槽：FR 前右）</th>
+<th align="left">标准公式</th>
+<th align="left">理解与手法要点</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>F2L 11</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_11.png" alt="F2L 11"></td>
-<td style="text-align:left"><code>U&#39; (R U2 R&#39;) U y&#39; (R&#39; U&#39; R)</code></td>
-<td style="text-align:left">拆开后重新配对（或 <code>y&#39; R U2 R2 U&#39; R2 U&#39; R&#39;</code>）</td>
+<tbody><tr>
+<td align="center"><strong>F2L 11</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_11.png" alt="F2L 11"></td>
+<td align="left"><code>U&#39; (R U2 R&#39;) U y&#39; (R&#39; U&#39; R)</code></td>
+<td align="left">拆开后重新配对（或 <code>y&#39; R U2 R2 U&#39; R2 U&#39; R&#39;</code>）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 12</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_12.png" alt="F2L 12"></td>
-<td style="text-align:left"><code>R U&#39; R&#39; U R U&#39; R&#39; U2 R U&#39; R&#39;</code></td>
-<td style="text-align:left">顶层相连错误配对拆解（常用：<code>R&#39; U2 R2 U R2 U R</code>）</td>
+<td align="center"><strong>F2L 12</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_12.png" alt="F2L 12"></td>
+<td align="left"><code>R U&#39; R&#39; U R U&#39; R&#39; U2 R U&#39; R&#39;</code></td>
+<td align="left">顶层相连错误配对拆解（常用：<code>R&#39; U2 R2 U R2 U R</code>）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 13</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_13.png" alt="F2L 13"></td>
-<td style="text-align:left"><code>y&#39; U (R&#39; U R) U&#39; (R&#39; U&#39; R)</code></td>
-<td style="text-align:left">反向相连，提角配对入槽</td>
+<td align="center"><strong>F2L 13</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_13.png" alt="F2L 13"></td>
+<td align="left"><code>y&#39; U (R&#39; U R) U&#39; (R&#39; U&#39; R)</code></td>
+<td align="left">反向相连，提角配对入槽</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 14</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_14.png" alt="F2L 14"></td>
-<td style="text-align:left"><code>U&#39; (R U&#39; R&#39;) U (R U R&#39;)</code></td>
-<td style="text-align:left">同色相邻，藏角错位配对</td>
+<td align="center"><strong>F2L 14</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_14.png" alt="F2L 14"></td>
+<td align="left"><code>U&#39; (R U&#39; R&#39;) U (R U R&#39;)</code></td>
+<td align="left">同色相邻，藏角错位配对</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 15</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_15.png" alt="F2L 15"></td>
-<td style="text-align:left"><code>(R U R&#39;) U2 (R U&#39; R&#39; U) (R U&#39; R&#39;)</code></td>
-<td style="text-align:left">相连异色，先拆分再三步入槽（进阶：<code>R&#39; D&#39; R U&#39; R&#39; D R U R U&#39; R&#39;</code>）</td>
+<td align="center"><strong>F2L 15</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_15.png" alt="F2L 15"></td>
+<td align="left"><code>(R U R&#39;) U2 (R U&#39; R&#39; U) (R U&#39; R&#39;)</code></td>
+<td align="left">相连异色，先拆分再三步入槽（进阶：<code>R&#39; D&#39; R U&#39; R&#39; D R U R U&#39; R&#39;</code>）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 16</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_16.png" alt="F2L 16"></td>
-<td style="text-align:left"><code>(R U&#39; R&#39;) U2 y&#39; (R&#39; U&#39; R)</code></td>
-<td style="text-align:left">相连异色，拆分后直接成型</td>
+<td align="center"><strong>F2L 16</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_16.png" alt="F2L 16"></td>
+<td align="left"><code>(R U&#39; R&#39;) U2 y&#39; (R&#39; U&#39; R)</code></td>
+<td align="left">相连异色，拆分后直接成型</td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-2-4-角块白色朝上（共-8-条）"><a href="#4-2-4-角块白色朝上（共-8-条）" class="headerlink" title="4.2.4 角块白色朝上（共 8 条）"></a>4.2.4 角块白色朝上（共 8 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-2-4-角块白色朝上（共-8-条）"><a href="#4-2-4-角块白色朝上（共-8-条）" class="headerlink" title="4.2.4 角块白色朝上（共 8 条）"></a>4.2.4 角块白色朝上（共 8 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:center">图示（目标槽：FR 前右）</th>
-<th style="text-align:left">标准公式</th>
-<th style="text-align:left">理解与手法要点</th>
+<th align="center">编号</th>
+<th align="center">图示（目标槽：FR 前右）</th>
+<th align="left">标准公式</th>
+<th align="left">理解与手法要点</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>F2L 17</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_17.png" alt="F2L 17"></td>
-<td style="text-align:left"><code>(R U2 R&#39;) U&#39; (R U R&#39;)</code></td>
-<td style="text-align:left">棱块同色对齐侧面，转角配对</td>
+<tbody><tr>
+<td align="center"><strong>F2L 17</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_17.png" alt="F2L 17"></td>
+<td align="left"><code>(R U2 R&#39;) U&#39; (R U R&#39;)</code></td>
+<td align="left">棱块同色对齐侧面，转角配对</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 18</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_18.png" alt="F2L 18"></td>
-<td style="text-align:left"><code>y&#39; (R&#39; U2 R) U (R&#39; U&#39; R)</code></td>
-<td style="text-align:left">镜像白朝上配对</td>
+<td align="center"><strong>F2L 18</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_18.png" alt="F2L 18"></td>
+<td align="left"><code>y&#39; (R&#39; U2 R) U (R&#39; U&#39; R)</code></td>
+<td align="left">镜像白朝上配对</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 19</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_19.png" alt="F2L 19"></td>
-<td style="text-align:left"><code>U (R U2 R&#39;) U (R U&#39; R&#39;)</code></td>
-<td style="text-align:left">白朝上，棱块在远处</td>
+<td align="center"><strong>F2L 19</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_19.png" alt="F2L 19"></td>
+<td align="left"><code>U (R U2 R&#39;) U (R U&#39; R&#39;)</code></td>
+<td align="left">白朝上，棱块在远处</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 20</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_20.png" alt="F2L 20"></td>
-<td style="text-align:left"><code>y&#39; U&#39; (R&#39; U2 R) U&#39; (R&#39; U R)</code></td>
-<td style="text-align:left">镜像白朝上，棱块在远处</td>
+<td align="center"><strong>F2L 20</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_20.png" alt="F2L 20"></td>
+<td align="left"><code>y&#39; U&#39; (R&#39; U2 R) U&#39; (R&#39; U R)</code></td>
+<td align="left">镜像白朝上，棱块在远处</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 21</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_21.png" alt="F2L 21"></td>
-<td style="text-align:left"><code>(R U&#39; R&#39;) U2 (R U R&#39;)</code></td>
-<td style="text-align:left">白朝上，直接藏棱翻角配对</td>
+<td align="center"><strong>F2L 21</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_21.png" alt="F2L 21"></td>
+<td align="left"><code>(R U&#39; R&#39;) U2 (R U R&#39;)</code></td>
+<td align="left">白朝上，直接藏棱翻角配对</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 22</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_22.png" alt="F2L 22"></td>
-<td style="text-align:left"><code>y&#39; (R&#39; U R) U2 (R&#39; U&#39; R)</code></td>
-<td style="text-align:left">镜像白朝上，藏棱翻角配对</td>
+<td align="center"><strong>F2L 22</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_22.png" alt="F2L 22"></td>
+<td align="left"><code>y&#39; (R&#39; U R) U2 (R&#39; U&#39; R)</code></td>
+<td align="left">镜像白朝上，藏棱翻角配对</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 23</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_23.png" alt="F2L 23"></td>
-<td style="text-align:left"><code>U2 R2 U2 (R&#39; U&#39; R) U&#39; R2</code></td>
-<td style="text-align:left">白朝上且与棱块相连（同色），经典高效公式</td>
+<td align="center"><strong>F2L 23</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_23.png" alt="F2L 23"></td>
+<td align="left"><code>U2 R2 U2 (R&#39; U&#39; R) U&#39; R2</code></td>
+<td align="left">白朝上且与棱块相连（同色），经典高效公式</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 24</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_24.png" alt="F2L 24"></td>
-<td style="text-align:left"><code>y&#39; U2 R2 U2 (R U R&#39;) U R2</code></td>
-<td style="text-align:left">镜像白朝上且相连，高效公式</td>
+<td align="center"><strong>F2L 24</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_24.png" alt="F2L 24"></td>
+<td align="left"><code>y&#39; U2 R2 U2 (R U R&#39;) U R2</code></td>
+<td align="left">镜像白朝上且相连，高效公式</td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-2-5-角块在底层、棱块在顶层（共-6-条）"><a href="#4-2-5-角块在底层、棱块在顶层（共-6-条）" class="headerlink" title="4.2.5 角块在底层、棱块在顶层（共 6 条）"></a>4.2.5 角块在底层、棱块在顶层（共 6 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-2-5-角块在底层、棱块在顶层（共-6-条）"><a href="#4-2-5-角块在底层、棱块在顶层（共-6-条）" class="headerlink" title="4.2.5 角块在底层、棱块在顶层（共 6 条）"></a>4.2.5 角块在底层、棱块在顶层（共 6 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:center">图示（目标槽：FR 前右）</th>
-<th style="text-align:left">标准公式</th>
-<th style="text-align:left">理解与手法要点</th>
+<th align="center">编号</th>
+<th align="center">图示（目标槽：FR 前右）</th>
+<th align="left">标准公式</th>
+<th align="left">理解与手法要点</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>F2L 25</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_25.png" alt="F2L 25"></td>
-<td style="text-align:left"><code>U&#39; (R&#39; F R F&#39;) (R U R&#39;)</code></td>
-<td style="text-align:left">角块归位方向正确，用大锤公式入棱（或 <code>U&#39; F&#39; R U R&#39; U&#39; R&#39; F R</code>）</td>
+<tbody><tr>
+<td align="center"><strong>F2L 25</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_25.png" alt="F2L 25"></td>
+<td align="left"><code>U&#39; (R&#39; F R F&#39;) (R U R&#39;)</code></td>
+<td align="left">角块归位方向正确，用大锤公式入棱（或 <code>U&#39; F&#39; R U R&#39; U&#39; R&#39; F R</code>）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 26</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_26.png" alt="F2L 26"></td>
-<td style="text-align:left"><code>U (R U&#39; R&#39;) U&#39; y&#39; (R&#39; U R)</code></td>
-<td style="text-align:left">角块归位正确，经典层先法入棱</td>
+<td align="center"><strong>F2L 26</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_26.png" alt="F2L 26"></td>
+<td align="left"><code>U (R U&#39; R&#39;) U&#39; y&#39; (R&#39; U R)</code></td>
+<td align="left">角块归位正确，经典层先法入棱</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 27</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_27.png" alt="F2L 27"></td>
-<td style="text-align:left"><code>(R U&#39; R&#39; U) (R U&#39; R&#39;)</code></td>
-<td style="text-align:left">角块白朝右，顶层棱对位，连续两次提放</td>
+<td align="center"><strong>F2L 27</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_27.png" alt="F2L 27"></td>
+<td align="left"><code>(R U&#39; R&#39; U) (R U&#39; R&#39;)</code></td>
+<td align="left">角块白朝右，顶层棱对位，连续两次提放</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 28</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_28.png" alt="F2L 28"></td>
-<td style="text-align:left"><code>(R U R&#39; U&#39;) F (R&#39; F&#39; R)</code></td>
-<td style="text-align:left">角块白朝前，顶层棱对位（或 <code>y&#39; R&#39; U R U&#39; R&#39; U R</code>）</td>
+<td align="center"><strong>F2L 28</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_28.png" alt="F2L 28"></td>
+<td align="left"><code>(R U R&#39; U&#39;) F (R&#39; F&#39; R)</code></td>
+<td align="left">角块白朝前，顶层棱对位（或 <code>y&#39; R&#39; U R U&#39; R&#39; U R</code>）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 29</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_29.png" alt="F2L 29"></td>
-<td style="text-align:left"><code>(R&#39; F R F&#39;) (R&#39; F R F&#39;)</code></td>
-<td style="text-align:left">角块白朝前，两次大锤（或 <code>y&#39; R&#39; U&#39; R U R&#39; U&#39; R</code>）</td>
+<td align="center"><strong>F2L 29</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_29.png" alt="F2L 29"></td>
+<td align="left"><code>(R&#39; F R F&#39;) (R&#39; F R F&#39;)</code></td>
+<td align="left">角块白朝前，两次大锤（或 <code>y&#39; R&#39; U&#39; R U R&#39; U&#39; R</code>）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 30</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_30.png" alt="F2L 30"></td>
-<td style="text-align:left"><code>(R U R&#39; U&#39;) (R U R&#39;)</code></td>
-<td style="text-align:left">角块白朝右，最顺手双上勾公式</td>
+<td align="center"><strong>F2L 30</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_30.png" alt="F2L 30"></td>
+<td align="left"><code>(R U R&#39; U&#39;) (R U R&#39;)</code></td>
+<td align="left">角块白朝右，最顺手双上勾公式</td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-2-6-角块在顶层、棱块在槽内（共-6-条）"><a href="#4-2-6-角块在顶层、棱块在槽内（共-6-条）" class="headerlink" title="4.2.6 角块在顶层、棱块在槽内（共 6 条）"></a>4.2.6 角块在顶层、棱块在槽内（共 6 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-2-6-角块在顶层、棱块在槽内（共-6-条）"><a href="#4-2-6-角块在顶层、棱块在槽内（共-6-条）" class="headerlink" title="4.2.6 角块在顶层、棱块在槽内（共 6 条）"></a>4.2.6 角块在顶层、棱块在槽内（共 6 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:center">图示（目标槽：FR 前右）</th>
-<th style="text-align:left">标准公式</th>
-<th style="text-align:left">理解与手法要点</th>
+<th align="center">编号</th>
+<th align="center">图示（目标槽：FR 前右）</th>
+<th align="left">标准公式</th>
+<th align="left">理解与手法要点</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>F2L 31</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_31.png" alt="F2L 31"></td>
-<td style="text-align:left"><code>U&#39; (R&#39; F R F&#39;) (R U&#39; R&#39;)</code></td>
-<td style="text-align:left">棱块色反、角块白朝上，大锤翻棱配对</td>
+<tbody><tr>
+<td align="center"><strong>F2L 31</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_31.png" alt="F2L 31"></td>
+<td align="left"><code>U&#39; (R&#39; F R F&#39;) (R U&#39; R&#39;)</code></td>
+<td align="left">棱块色反、角块白朝上，大锤翻棱配对</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 32</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_32.png" alt="F2L 32"></td>
-<td style="text-align:left"><code>(R U R&#39; U&#39;) (R U R&#39; U&#39;) (R U R&#39;)</code></td>
-<td style="text-align:left">棱块正确、角块白朝上，三次 Sexy Move</td>
+<td align="center"><strong>F2L 32</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_32.png" alt="F2L 32"></td>
+<td align="left"><code>(R U R&#39; U&#39;) (R U R&#39; U&#39;) (R U R&#39;)</code></td>
+<td align="left">棱块正确、角块白朝上，三次 Sexy Move</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 33</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_33.png" alt="F2L 33"></td>
-<td style="text-align:left"><code>U&#39; (R U&#39; R&#39;) U2 (R U&#39; R&#39;)</code></td>
-<td style="text-align:left">棱块正确、角块白朝前</td>
+<td align="center"><strong>F2L 33</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_33.png" alt="F2L 33"></td>
+<td align="left"><code>U&#39; (R U&#39; R&#39;) U2 (R U&#39; R&#39;)</code></td>
+<td align="left">棱块正确、角块白朝前</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 34</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_34.png" alt="F2L 34"></td>
-<td style="text-align:left"><code>U (R U R&#39;) U2 (R U R&#39;)</code></td>
-<td style="text-align:left">棱块正确、角块白朝右</td>
+<td align="center"><strong>F2L 34</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_34.png" alt="F2L 34"></td>
+<td align="left"><code>U (R U R&#39;) U2 (R U R&#39;)</code></td>
+<td align="left">棱块正确、角块白朝右</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 35</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_35.png" alt="F2L 35"></td>
-<td style="text-align:left"><code>U&#39; (R U R&#39;) U y&#39; (R&#39; U&#39; R)</code></td>
-<td style="text-align:left">棱块色反、角块白朝右</td>
+<td align="center"><strong>F2L 35</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_35.png" alt="F2L 35"></td>
+<td align="left"><code>U&#39; (R U R&#39;) U y&#39; (R&#39; U&#39; R)</code></td>
+<td align="left">棱块色反、角块白朝右</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 36</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_36.png" alt="F2L 36"></td>
-<td style="text-align:left"><code>U2 (R&#39; F R F&#39;) U2 (R U R&#39;)</code></td>
-<td style="text-align:left">棱块色反、角块白朝前（或 <code>U F&#39; U&#39; F U&#39; R U R&#39;</code>）</td>
+<td align="center"><strong>F2L 36</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_36.png" alt="F2L 36"></td>
+<td align="left"><code>U2 (R&#39; F R F&#39;) U2 (R U R&#39;)</code></td>
+<td align="left">棱块色反、角块白朝前（或 <code>U F&#39; U&#39; F U&#39; R U R&#39;</code>）</td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-2-7-角棱均在槽内（共-5-条）"><a href="#4-2-7-角棱均在槽内（共-5-条）" class="headerlink" title="4.2.7 角棱均在槽内（共 5 条）"></a>4.2.7 角棱均在槽内（共 5 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-2-7-角棱均在槽内（共-5-条）"><a href="#4-2-7-角棱均在槽内（共-5-条）" class="headerlink" title="4.2.7 角棱均在槽内（共 5 条）"></a>4.2.7 角棱均在槽内（共 5 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:center">图示（目标槽：FR 前右）</th>
-<th style="text-align:left">标准公式</th>
-<th style="text-align:left">理解与手法要点</th>
+<th align="center">编号</th>
+<th align="center">图示（目标槽：FR 前右）</th>
+<th align="left">标准公式</th>
+<th align="left">理解与手法要点</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>F2L 37</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_37.png" alt="F2L 37"></td>
-<td style="text-align:left"><code>(R U&#39; R&#39;) U y&#39; (R&#39; U2 R) U2 (R&#39; U R)</code></td>
-<td style="text-align:left">角归位正确、棱块原地翻转（顺手公式：<code>R2 U2 F R2 F&#39; U2 R&#39; U R&#39;</code>）</td>
+<tbody><tr>
+<td align="center"><strong>F2L 37</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_37.png" alt="F2L 37"></td>
+<td align="left"><code>(R U&#39; R&#39;) U y&#39; (R&#39; U2 R) U2 (R&#39; U R)</code></td>
+<td align="left">角归位正确、棱块原地翻转（顺手公式：<code>R2 U2 F R2 F&#39; U2 R&#39; U R&#39;</code>）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 38</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_38.png" alt="F2L 38"></td>
-<td style="text-align:left"><code>(R U&#39; R&#39; U&#39;) (R U R&#39;) U2 (R U&#39; R&#39;)</code></td>
-<td style="text-align:left">棱正确、角块白朝右</td>
+<td align="center"><strong>F2L 38</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_38.png" alt="F2L 38"></td>
+<td align="left"><code>(R U&#39; R&#39; U&#39;) (R U R&#39;) U2 (R U&#39; R&#39;)</code></td>
+<td align="left">棱正确、角块白朝右</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 39</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_39.png" alt="F2L 39"></td>
-<td style="text-align:left"><code>(R U&#39; R&#39; U) (R U2 R&#39;) U (R U&#39; R&#39;)</code></td>
-<td style="text-align:left">棱正确、角块白朝前</td>
+<td align="center"><strong>F2L 39</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_39.png" alt="F2L 39"></td>
+<td align="left"><code>(R U&#39; R&#39; U) (R U2 R&#39;) U (R U&#39; R&#39;)</code></td>
+<td align="left">棱正确、角块白朝前</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 40</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_40.png" alt="F2L 40"></td>
-<td style="text-align:left"><code>(R U&#39; R&#39;) U&#39; (R U&#39; R&#39;) U y&#39; (R&#39; U&#39; R)</code></td>
-<td style="text-align:left">棱色反、角块白朝右（或 <code>r U&#39; r&#39; U2 r U r&#39; R U R&#39;</code>）</td>
+<td align="center"><strong>F2L 40</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_40.png" alt="F2L 40"></td>
+<td align="left"><code>(R U&#39; R&#39;) U&#39; (R U&#39; R&#39;) U y&#39; (R&#39; U&#39; R)</code></td>
+<td align="left">棱色反、角块白朝右（或 <code>r U&#39; r&#39; U2 r U r&#39; R U R&#39;</code>）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F2L 41</strong></td>
-<td style="text-align:center"><img src="/2024/07/26/cube/f2l_41.png" alt="F2L 41"></td>
-<td style="text-align:left"><code>(R U R&#39; U&#39;) (R U&#39; R&#39;) U2 y&#39; (R&#39; U&#39; R)</code></td>
-<td style="text-align:left">棱色反、角块白朝前</td>
+<td align="center"><strong>F2L 41</strong></td>
+<td align="center"><img src="/2024/07/26/cube/f2l_41.png" alt="F2L 41"></td>
+<td align="left"><code>(R U R&#39; U&#39;) (R U&#39; R&#39;) U2 y&#39; (R&#39; U&#39; R)</code></td>
+<td align="left">棱色反、角块白朝前</td>
 </tr>
-</tbody>
-</table>
-</div>
+</tbody></table>
 <hr>
-<h3 id="4-3-OLL（Orientation-of-the-Last-Layer，顶层朝向全-57-条公式）"><a href="#4-3-OLL（Orientation-of-the-Last-Layer，顶层朝向全-57-条公式）" class="headerlink" title="4.3 OLL（Orientation of the Last Layer，顶层朝向全 57 条公式）"></a>4.3 OLL（Orientation of the Last Layer，顶层朝向全 57 条公式）</h3><p>OLL 的目标是将顶面（U 面）全部翻成黄色（不关心侧面颜色排列）。图示采用标准顶面俯视图：<strong>黄色方块 = 顶面已朝上黄色贴纸，深灰方块 = 非黄色贴纸，外围黄色色条 = 黄色贴纸朝向该侧面；正下方为前面（F 面）</strong>。</p>
+<h3 id="4-3-OLL（Orientation-of-the-Last-Layer，顶层朝向全-57-条公式）"><a href="#4-3-OLL（Orientation-of-the-Last-Layer，顶层朝向全-57-条公式）" class="headerlink" title="4.3 OLL（Orientation of the Last Layer，顶层朝向全 57 条公式）"></a>4.3 OLL（Orientation of the Last Layer，顶层朝向全 57 条公式）</h3><p>OLL 的目标是将顶面（U 面）全部翻成黄色（不关心侧面颜色排列）。图示采用标准顶面俯视图：<strong>黄色方块 &#x3D; 顶面已朝上黄色贴纸，深灰方块 &#x3D; 非黄色贴纸，外围黄色色条 &#x3D; 黄色贴纸朝向该侧面；正下方为前面（F 面）</strong>。</p>
 <blockquote>
 <p><strong>新手速通：两步法 OLL（2-Look OLL，共 10 条必背）</strong><br>初期只需先记以下 <strong>10 条</strong>即可完成任意 OLL：</p>
 <ul>
@@ -1088,560 +1034,500 @@
 <li><strong>第二步（顶面全黄，7 条十字 OCLL）</strong>：直接背熟下方 <strong>4.3.1 十字形（OLL 21–27）</strong> 全部 7 条。</li>
 </ul>
 </blockquote>
-<h4 id="4-3-1-十字形（全棱已翻-OCLL）（共-7-条）"><a href="#4-3-1-十字形（全棱已翻-OCLL）（共-7-条）" class="headerlink" title="4.3.1 十字形（全棱已翻/OCLL）（共 7 条）"></a>4.3.1 十字形（全棱已翻/OCLL）（共 7 条）</h4><div class="table-container">
-<table>
+<h4 id="4-3-1-十字形（全棱已翻-OCLL）（共-7-条）"><a href="#4-3-1-十字形（全棱已翻-OCLL）（共-7-条）" class="headerlink" title="4.3.1 十字形（全棱已翻&#x2F;OCLL）（共 7 条）"></a>4.3.1 十字形（全棱已翻&#x2F;OCLL）（共 7 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（下方为 F 面）</th>
-<th style="text-align:left">标准公式</th>
+<th align="center">编号</th>
+<th align="left">俗称</th>
+<th align="center">图示（下方为 F 面）</th>
+<th align="left">标准公式</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>OLL 21</strong></td>
-<td style="text-align:left">双鱼/十字对称</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_21.png" alt="OLL 21"></td>
-<td style="text-align:left"><code>(R U2 R&#39; U&#39;) (R U R&#39; U&#39;) (R U&#39; R&#39;)</code></td>
+<tbody><tr>
+<td align="center"><strong>OLL 21</strong></td>
+<td align="left">双鱼&#x2F;十字对称</td>
+<td align="center"><img src="/2024/07/26/cube/oll_21.png" alt="OLL 21"></td>
+<td align="left"><code>(R U2 R&#39; U&#39;) (R U R&#39; U&#39;) (R U&#39; R&#39;)</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 22</strong></td>
-<td style="text-align:left">双灯/车灯十字</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_22.png" alt="OLL 22"></td>
-<td style="text-align:left"><code>R U2 (R2 U&#39; R2 U&#39;) R2 U2 R</code></td>
+<td align="center"><strong>OLL 22</strong></td>
+<td align="left">双灯&#x2F;车灯十字</td>
+<td align="center"><img src="/2024/07/26/cube/oll_22.png" alt="OLL 22"></td>
+<td align="left"><code>R U2 (R2 U&#39; R2 U&#39;) R2 U2 R</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 23</strong></td>
-<td style="text-align:left">单灯/车头灯</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_23.png" alt="OLL 23"></td>
-<td style="text-align:left"><code>R2 D (R&#39; U2 R) D&#39; (R&#39; U2 R&#39;)</code></td>
+<td align="center"><strong>OLL 23</strong></td>
+<td align="left">单灯&#x2F;车头灯</td>
+<td align="center"><img src="/2024/07/26/cube/oll_23.png" alt="OLL 23"></td>
+<td align="left"><code>R2 D (R&#39; U2 R) D&#39; (R&#39; U2 R&#39;)</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 24</strong></td>
-<td style="text-align:left">小锤/坦克</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_24.png" alt="OLL 24"></td>
-<td style="text-align:left"><code>(r U R&#39; U&#39;) (r&#39; F R F&#39;)</code></td>
+<td align="center"><strong>OLL 24</strong></td>
+<td align="left">小锤&#x2F;坦克</td>
+<td align="center"><img src="/2024/07/26/cube/oll_24.png" alt="OLL 24"></td>
+<td align="left"><code>(r U R&#39; U&#39;) (r&#39; F R F&#39;)</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 25</strong></td>
-<td style="text-align:left">领结/双8</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_25.png" alt="OLL 25"></td>
-<td style="text-align:left"><code>F&#39; (r U R&#39; U&#39;) (r&#39; F R)</code></td>
+<td align="center"><strong>OLL 25</strong></td>
+<td align="left">领结&#x2F;双8</td>
+<td align="center"><img src="/2024/07/26/cube/oll_25.png" alt="OLL 25"></td>
+<td align="left"><code>F&#39; (r U R&#39; U&#39;) (r&#39; F R)</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 26</strong></td>
-<td style="text-align:left">小鱼2（Anti-Sune）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_26.png" alt="OLL 26"></td>
-<td style="text-align:left"><code>R U2 R&#39; U&#39; R U&#39; R&#39;</code></td>
+<td align="center"><strong>OLL 26</strong></td>
+<td align="left">小鱼2（Anti-Sune）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_26.png" alt="OLL 26"></td>
+<td align="left"><code>R U2 R&#39; U&#39; R U&#39; R&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 27</strong></td>
-<td style="text-align:left">小鱼1（Sune）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_27.png" alt="OLL 27"></td>
-<td style="text-align:left"><code>R U R&#39; U R U2 R&#39;</code></td>
+<td align="center"><strong>OLL 27</strong></td>
+<td align="left">小鱼1（Sune）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_27.png" alt="OLL 27"></td>
+<td align="left"><code>R U R&#39; U R U2 R&#39;</code></td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-3-2-点形（无棱已翻-Dot）（共-8-条）"><a href="#4-3-2-点形（无棱已翻-Dot）（共-8-条）" class="headerlink" title="4.3.2 点形（无棱已翻/Dot）（共 8 条）"></a>4.3.2 点形（无棱已翻/Dot）（共 8 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-3-2-点形（无棱已翻-Dot）（共-8-条）"><a href="#4-3-2-点形（无棱已翻-Dot）（共-8-条）" class="headerlink" title="4.3.2 点形（无棱已翻&#x2F;Dot）（共 8 条）"></a>4.3.2 点形（无棱已翻&#x2F;Dot）（共 8 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（下方为 F 面）</th>
-<th style="text-align:left">标准公式</th>
+<th align="center">编号</th>
+<th align="left">俗称</th>
+<th align="center">图示（下方为 F 面）</th>
+<th align="left">标准公式</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>OLL 01</strong></td>
-<td style="text-align:left">双侧条点</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_01.png" alt="OLL 01"></td>
-<td style="text-align:left"><code>(R U2 R2 F R F&#39;) U2 (R&#39; F R F&#39;)</code></td>
+<tbody><tr>
+<td align="center"><strong>OLL 01</strong></td>
+<td align="left">双侧条点</td>
+<td align="center"><img src="/2024/07/26/cube/oll_01.png" alt="OLL 01"></td>
+<td align="left"><code>(R U2 R2 F R F&#39;) U2 (R&#39; F R F&#39;)</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 02</strong></td>
-<td style="text-align:left">赞博尼点</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_02.png" alt="OLL 02"></td>
-<td style="text-align:left"><code>F (R U R&#39; U&#39;) F&#39; f (R U R&#39; U&#39;) f&#39;</code></td>
+<td align="center"><strong>OLL 02</strong></td>
+<td align="left">赞博尼点</td>
+<td align="center"><img src="/2024/07/26/cube/oll_02.png" alt="OLL 02"></td>
+<td align="left"><code>F (R U R&#39; U&#39;) F&#39; f (R U R&#39; U&#39;) f&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 03</strong></td>
-<td style="text-align:left">左下角点</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_03.png" alt="OLL 03"></td>
-<td style="text-align:left"><code>f (R U R&#39; U&#39;) f&#39; U&#39; F (R U R&#39; U&#39;) F&#39;</code></td>
+<td align="center"><strong>OLL 03</strong></td>
+<td align="left">左下角点</td>
+<td align="center"><img src="/2024/07/26/cube/oll_03.png" alt="OLL 03"></td>
+<td align="left"><code>f (R U R&#39; U&#39;) f&#39; U&#39; F (R U R&#39; U&#39;) F&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 04</strong></td>
-<td style="text-align:left">右下角点</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_04.png" alt="OLL 04"></td>
-<td style="text-align:left"><code>f (R U R&#39; U&#39;) f&#39; U F (R U R&#39; U&#39;) F&#39;</code></td>
+<td align="center"><strong>OLL 04</strong></td>
+<td align="left">右下角点</td>
+<td align="center"><img src="/2024/07/26/cube/oll_04.png" alt="OLL 04"></td>
+<td align="left"><code>f (R U R&#39; U&#39;) f&#39; U F (R U R&#39; U&#39;) F&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 17</strong></td>
-<td style="text-align:left">对角两点</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_17.png" alt="OLL 17"></td>
-<td style="text-align:left"><code>(R U R&#39; U) (R&#39; F R F&#39;) U2 (R&#39; F R F&#39;)</code></td>
+<td align="center"><strong>OLL 17</strong></td>
+<td align="left">对角两点</td>
+<td align="center"><img src="/2024/07/26/cube/oll_17.png" alt="OLL 17"></td>
+<td align="left"><code>(R U R&#39; U) (R&#39; F R F&#39;) U2 (R&#39; F R F&#39;)</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 18</strong></td>
-<td style="text-align:left">皇冠点（前灯）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_18.png" alt="OLL 18"></td>
-<td style="text-align:left"><code>r U R&#39; U R U2 r2 U&#39; R U&#39; R&#39; U2 r</code></td>
+<td align="center"><strong>OLL 18</strong></td>
+<td align="left">皇冠点（前灯）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_18.png" alt="OLL 18"></td>
+<td align="left"><code>r U R&#39; U R U2 r2 U&#39; R U&#39; R&#39; U2 r</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 19</strong></td>
-<td style="text-align:left">兔子点（侧单）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_19.png" alt="OLL 19"></td>
-<td style="text-align:left"><code>r&#39; R U (R U R&#39; U&#39;) r R2 F R F&#39;</code></td>
+<td align="center"><strong>OLL 19</strong></td>
+<td align="left">兔子点（侧单）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_19.png" alt="OLL 19"></td>
+<td align="left"><code>r&#39; R U (R U R&#39; U&#39;) r R2 F R F&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 20</strong></td>
-<td style="text-align:left">X形全角已翻点</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_20.png" alt="OLL 20"></td>
-<td style="text-align:left"><code>r U R&#39; U&#39; M2 U R U&#39; R&#39; U&#39; M&#39;</code></td>
+<td align="center"><strong>OLL 20</strong></td>
+<td align="left">X形全角已翻点</td>
+<td align="center"><img src="/2024/07/26/cube/oll_20.png" alt="OLL 20"></td>
+<td align="left"><code>r U R&#39; U&#39; M2 U R U&#39; R&#39; U&#39; M&#39;</code></td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-3-3-四角已翻（仅翻两棱）（共-2-条）"><a href="#4-3-3-四角已翻（仅翻两棱）（共-2-条）" class="headerlink" title="4.3.3 四角已翻（仅翻两棱）（共 2 条）"></a>4.3.3 四角已翻（仅翻两棱）（共 2 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-3-3-四角已翻（仅翻两棱）（共-2-条）"><a href="#4-3-3-四角已翻（仅翻两棱）（共-2-条）" class="headerlink" title="4.3.3 四角已翻（仅翻两棱）（共 2 条）"></a>4.3.3 四角已翻（仅翻两棱）（共 2 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（下方为 F 面）</th>
-<th style="text-align:left">标准公式</th>
+<th align="center">编号</th>
+<th align="left">俗称</th>
+<th align="center">图示（下方为 F 面）</th>
+<th align="left">标准公式</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>OLL 28</strong></td>
-<td style="text-align:left">邻棱翻转</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_28.png" alt="OLL 28"></td>
-<td style="text-align:left"><code>r U R&#39; U&#39; M U R U&#39; R&#39;</code></td>
+<tbody><tr>
+<td align="center"><strong>OLL 28</strong></td>
+<td align="left">邻棱翻转</td>
+<td align="center"><img src="/2024/07/26/cube/oll_28.png" alt="OLL 28"></td>
+<td align="left"><code>r U R&#39; U&#39; M U R U&#39; R&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 57</strong></td>
-<td style="text-align:left">对棱翻转（H形）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_57.png" alt="OLL 57"></td>
-<td style="text-align:left"><code>(R U R&#39; U&#39;) M&#39; (U R U&#39; r&#39;)</code></td>
+<td align="center"><strong>OLL 57</strong></td>
+<td align="left">对棱翻转（H形）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_57.png" alt="OLL 57"></td>
+<td align="left"><code>(R U R&#39; U&#39;) M&#39; (U R U&#39; r&#39;)</code></td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-3-4-T字形（共-2-条）"><a href="#4-3-4-T字形（共-2-条）" class="headerlink" title="4.3.4 T字形（共 2 条）"></a>4.3.4 T字形（共 2 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-3-4-T字形（共-2-条）"><a href="#4-3-4-T字形（共-2-条）" class="headerlink" title="4.3.4 T字形（共 2 条）"></a>4.3.4 T字形（共 2 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（下方为 F 面）</th>
-<th style="text-align:left">标准公式</th>
+<th align="center">编号</th>
+<th align="left">俗称</th>
+<th align="center">图示（下方为 F 面）</th>
+<th align="left">标准公式</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>OLL 33</strong></td>
-<td style="text-align:left">T1（大锤T）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_33.png" alt="OLL 33"></td>
-<td style="text-align:left"><code>(R U R&#39; U&#39;) (R&#39; F R F&#39;)</code></td>
+<tbody><tr>
+<td align="center"><strong>OLL 33</strong></td>
+<td align="left">T1（大锤T）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_33.png" alt="OLL 33"></td>
+<td align="left"><code>(R U R&#39; U&#39;) (R&#39; F R F&#39;)</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 45</strong></td>
-<td style="text-align:left">T2（标准T）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_45.png" alt="OLL 45"></td>
-<td style="text-align:left"><code>F (R U R&#39; U&#39;) F&#39;</code></td>
+<td align="center"><strong>OLL 45</strong></td>
+<td align="left">T2（标准T）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_45.png" alt="OLL 45"></td>
+<td align="left"><code>F (R U R&#39; U&#39;) F&#39;</code></td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-3-5-方块形（田字角）（共-2-条）"><a href="#4-3-5-方块形（田字角）（共-2-条）" class="headerlink" title="4.3.5 方块形（田字角）（共 2 条）"></a>4.3.5 方块形（田字角）（共 2 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-3-5-方块形（田字角）（共-2-条）"><a href="#4-3-5-方块形（田字角）（共-2-条）" class="headerlink" title="4.3.5 方块形（田字角）（共 2 条）"></a>4.3.5 方块形（田字角）（共 2 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（下方为 F 面）</th>
-<th style="text-align:left">标准公式</th>
+<th align="center">编号</th>
+<th align="left">俗称</th>
+<th align="center">图示（下方为 F 面）</th>
+<th align="left">标准公式</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>OLL 05</strong></td>
-<td style="text-align:left">左方块</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_05.png" alt="OLL 05"></td>
-<td style="text-align:left"><code>r&#39; U2 (R U R&#39; U) r</code></td>
+<tbody><tr>
+<td align="center"><strong>OLL 05</strong></td>
+<td align="left">左方块</td>
+<td align="center"><img src="/2024/07/26/cube/oll_05.png" alt="OLL 05"></td>
+<td align="left"><code>r&#39; U2 (R U R&#39; U) r</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 06</strong></td>
-<td style="text-align:left">右方块</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_06.png" alt="OLL 06"></td>
-<td style="text-align:left"><code>r U2 (R&#39; U&#39; R U&#39;) r&#39;</code></td>
+<td align="center"><strong>OLL 06</strong></td>
+<td align="left">右方块</td>
+<td align="center"><img src="/2024/07/26/cube/oll_06.png" alt="OLL 06"></td>
+<td align="left"><code>r U2 (R&#39; U&#39; R U&#39;) r&#39;</code></td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-3-6-C字形（共-2-条）"><a href="#4-3-6-C字形（共-2-条）" class="headerlink" title="4.3.6 C字形（共 2 条）"></a>4.3.6 C字形（共 2 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-3-6-C字形（共-2-条）"><a href="#4-3-6-C字形（共-2-条）" class="headerlink" title="4.3.6 C字形（共 2 条）"></a>4.3.6 C字形（共 2 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（下方为 F 面）</th>
-<th style="text-align:left">标准公式</th>
+<th align="center">编号</th>
+<th align="left">俗称</th>
+<th align="center">图示（下方为 F 面）</th>
+<th align="left">标准公式</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>OLL 34</strong></td>
-<td style="text-align:left">C1（双侧角）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_34.png" alt="OLL 34"></td>
-<td style="text-align:left"><code>(R U R2 U&#39;) (R&#39; F R U) R U&#39; F&#39;</code></td>
+<tbody><tr>
+<td align="center"><strong>OLL 34</strong></td>
+<td align="left">C1（双侧角）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_34.png" alt="OLL 34"></td>
+<td align="left"><code>(R U R2 U&#39;) (R&#39; F R U) R U&#39; F&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 46</strong></td>
-<td style="text-align:left">C2（侧条C）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_46.png" alt="OLL 46"></td>
-<td style="text-align:left"><code>R&#39; U&#39; (R&#39; F R F&#39;) U R</code></td>
+<td align="center"><strong>OLL 46</strong></td>
+<td align="left">C2（侧条C）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_46.png" alt="OLL 46"></td>
+<td align="left"><code>R&#39; U&#39; (R&#39; F R F&#39;) U R</code></td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-3-7-W字形（共-2-条）"><a href="#4-3-7-W字形（共-2-条）" class="headerlink" title="4.3.7 W字形（共 2 条）"></a>4.3.7 W字形（共 2 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-3-7-W字形（共-2-条）"><a href="#4-3-7-W字形（共-2-条）" class="headerlink" title="4.3.7 W字形（共 2 条）"></a>4.3.7 W字形（共 2 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（下方为 F 面）</th>
-<th style="text-align:left">标准公式</th>
+<th align="center">编号</th>
+<th align="left">俗称</th>
+<th align="center">图示（下方为 F 面）</th>
+<th align="left">标准公式</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>OLL 36</strong></td>
-<td style="text-align:left">左W</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_36.png" alt="OLL 36"></td>
-<td style="text-align:left"><code>(L&#39; U&#39; L U&#39;) (L&#39; U L U) (L F&#39; L&#39; F)</code></td>
+<tbody><tr>
+<td align="center"><strong>OLL 36</strong></td>
+<td align="left">左W</td>
+<td align="center"><img src="/2024/07/26/cube/oll_36.png" alt="OLL 36"></td>
+<td align="left"><code>(L&#39; U&#39; L U&#39;) (L&#39; U L U) (L F&#39; L&#39; F)</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 38</strong></td>
-<td style="text-align:left">右W</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_38.png" alt="OLL 38"></td>
-<td style="text-align:left"><code>(R U R&#39; U) (R U&#39; R&#39; U&#39;) (R&#39; F R F&#39;)</code></td>
+<td align="center"><strong>OLL 38</strong></td>
+<td align="left">右W</td>
+<td align="center"><img src="/2024/07/26/cube/oll_38.png" alt="OLL 38"></td>
+<td align="left"><code>(R U R&#39; U) (R U&#39; R&#39; U&#39;) (R&#39; F R F&#39;)</code></td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-3-8-P字形（共-4-条）"><a href="#4-3-8-P字形（共-4-条）" class="headerlink" title="4.3.8 P字形（共 4 条）"></a>4.3.8 P字形（共 4 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-3-8-P字形（共-4-条）"><a href="#4-3-8-P字形（共-4-条）" class="headerlink" title="4.3.8 P字形（共 4 条）"></a>4.3.8 P字形（共 4 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（下方为 F 面）</th>
-<th style="text-align:left">标准公式</th>
+<th align="center">编号</th>
+<th align="left">俗称</th>
+<th align="center">图示（下方为 F 面）</th>
+<th align="left">标准公式</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>OLL 31</strong></td>
-<td style="text-align:left">P1（右翻P）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_31.png" alt="OLL 31"></td>
-<td style="text-align:left"><code>R&#39; U&#39; F U R U&#39; R&#39; F&#39; R</code></td>
+<tbody><tr>
+<td align="center"><strong>OLL 31</strong></td>
+<td align="left">P1（右翻P）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_31.png" alt="OLL 31"></td>
+<td align="left"><code>R&#39; U&#39; F U R U&#39; R&#39; F&#39; R</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 32</strong></td>
-<td style="text-align:left">P2（左翻P）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_32.png" alt="OLL 32"></td>
-<td style="text-align:left"><code>S (R U R&#39; U&#39;) (R&#39; F R f&#39;)</code></td>
+<td align="center"><strong>OLL 32</strong></td>
+<td align="left">P2（左翻P）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_32.png" alt="OLL 32"></td>
+<td align="left"><code>S (R U R&#39; U&#39;) (R&#39; F R f&#39;)</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 43</strong></td>
-<td style="text-align:left">P3（左宽P）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_43.png" alt="OLL 43"></td>
-<td style="text-align:left"><code>f&#39; (L&#39; U&#39; L U) f</code></td>
+<td align="center"><strong>OLL 43</strong></td>
+<td align="left">P3（左宽P）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_43.png" alt="OLL 43"></td>
+<td align="left"><code>f&#39; (L&#39; U&#39; L U) f</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 44</strong></td>
-<td style="text-align:left">P4（右宽P）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_44.png" alt="OLL 44"></td>
-<td style="text-align:left"><code>f (R U R&#39; U&#39;) f&#39;</code></td>
+<td align="center"><strong>OLL 44</strong></td>
+<td align="left">P4（右宽P）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_44.png" alt="OLL 44"></td>
+<td align="left"><code>f (R U R&#39; U&#39;) f&#39;</code></td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-3-9-一字形（I形）（共-4-条）"><a href="#4-3-9-一字形（I形）（共-4-条）" class="headerlink" title="4.3.9 一字形（I形）（共 4 条）"></a>4.3.9 一字形（I形）（共 4 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-3-9-一字形（I形）（共-4-条）"><a href="#4-3-9-一字形（I形）（共-4-条）" class="headerlink" title="4.3.9 一字形（I形）（共 4 条）"></a>4.3.9 一字形（I形）（共 4 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（下方为 F 面）</th>
-<th style="text-align:left">标准公式</th>
+<th align="center">编号</th>
+<th align="left">俗称</th>
+<th align="center">图示（下方为 F 面）</th>
+<th align="left">标准公式</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>OLL 51</strong></td>
-<td style="text-align:left">I1（前灯侧单）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_51.png" alt="OLL 51"></td>
-<td style="text-align:left"><code>f (R U R&#39; U&#39;) (R U R&#39; U&#39;) f&#39;</code></td>
+<tbody><tr>
+<td align="center"><strong>OLL 51</strong></td>
+<td align="left">I1（前灯侧单）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_51.png" alt="OLL 51"></td>
+<td align="left"><code>f (R U R&#39; U&#39;) (R U R&#39; U&#39;) f&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 52</strong></td>
-<td style="text-align:left">I2（侧条I）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_52.png" alt="OLL 52"></td>
-<td style="text-align:left"><code>(R U R&#39; U R d&#39;) R U&#39; R&#39; F&#39;</code></td>
+<td align="center"><strong>OLL 52</strong></td>
+<td align="left">I2（侧条I）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_52.png" alt="OLL 52"></td>
+<td align="left"><code>(R U R&#39; U R d&#39;) R U&#39; R&#39; F&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 55</strong></td>
-<td style="text-align:left">I3（双侧条）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_55.png" alt="OLL 55"></td>
-<td style="text-align:left"><code>R U2 R2 U&#39; R U&#39; R&#39; U2 (F R F&#39;)</code></td>
+<td align="center"><strong>OLL 55</strong></td>
+<td align="left">I3（双侧条）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_55.png" alt="OLL 55"></td>
+<td align="left"><code>R U2 R2 U&#39; R U&#39; R&#39; U2 (F R F&#39;)</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 56</strong></td>
-<td style="text-align:left">I4（双车灯）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_56.png" alt="OLL 56"></td>
-<td style="text-align:left"><code>r U r&#39; (U R U&#39; R&#39;) (U R U&#39; R&#39;) r U&#39; r&#39;</code></td>
+<td align="center"><strong>OLL 56</strong></td>
+<td align="left">I4（双车灯）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_56.png" alt="OLL 56"></td>
+<td align="left"><code>r U r&#39; (U R U&#39; R&#39;) (U R U&#39; R&#39;) r U&#39; r&#39;</code></td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-3-10-鱼形（Fish）（共-4-条）"><a href="#4-3-10-鱼形（Fish）（共-4-条）" class="headerlink" title="4.3.10 鱼形（Fish）（共 4 条）"></a>4.3.10 鱼形（Fish）（共 4 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-3-10-鱼形（Fish）（共-4-条）"><a href="#4-3-10-鱼形（Fish）（共-4-条）" class="headerlink" title="4.3.10 鱼形（Fish）（共 4 条）"></a>4.3.10 鱼形（Fish）（共 4 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（下方为 F 面）</th>
-<th style="text-align:left">标准公式</th>
+<th align="center">编号</th>
+<th align="left">俗称</th>
+<th align="center">图示（下方为 F 面）</th>
+<th align="left">标准公式</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>OLL 09</strong></td>
-<td style="text-align:left">风筝鱼1</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_09.png" alt="OLL 09"></td>
-<td style="text-align:left"><code>(R U R&#39; U&#39;) R&#39; F R2 U R&#39; U&#39; F&#39;</code></td>
+<tbody><tr>
+<td align="center"><strong>OLL 09</strong></td>
+<td align="left">风筝鱼1</td>
+<td align="center"><img src="/2024/07/26/cube/oll_09.png" alt="OLL 09"></td>
+<td align="left"><code>(R U R&#39; U&#39;) R&#39; F R2 U R&#39; U&#39; F&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 10</strong></td>
-<td style="text-align:left">风筝鱼2</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_10.png" alt="OLL 10"></td>
-<td style="text-align:left"><code>(R U R&#39; U) (R&#39; F R F&#39;) R U2 R&#39;</code></td>
+<td align="center"><strong>OLL 10</strong></td>
+<td align="left">风筝鱼2</td>
+<td align="center"><img src="/2024/07/26/cube/oll_10.png" alt="OLL 10"></td>
+<td align="left"><code>(R U R&#39; U) (R&#39; F R F&#39;) R U2 R&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 35</strong></td>
-<td style="text-align:left">对称鱼</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_35.png" alt="OLL 35"></td>
-<td style="text-align:left"><code>R U2 R2 F R F&#39; R U2 R&#39;</code></td>
+<td align="center"><strong>OLL 35</strong></td>
+<td align="left">对称鱼</td>
+<td align="center"><img src="/2024/07/26/cube/oll_35.png" alt="OLL 35"></td>
+<td align="left"><code>R U2 R2 F R F&#39; R U2 R&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 37</strong></td>
-<td style="text-align:left">胖鱼（经典）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_37.png" alt="OLL 37"></td>
-<td style="text-align:left"><code>F R U&#39; R&#39; U&#39; R U R&#39; F&#39;</code></td>
+<td align="center"><strong>OLL 37</strong></td>
+<td align="left">胖鱼（经典）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_37.png" alt="OLL 37"></td>
+<td align="left"><code>F R U&#39; R&#39; U&#39; R U R&#39; F&#39;</code></td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-3-11-马步形（Knight）（共-4-条）"><a href="#4-3-11-马步形（Knight）（共-4-条）" class="headerlink" title="4.3.11 马步形（Knight）（共 4 条）"></a>4.3.11 马步形（Knight）（共 4 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-3-11-马步形（Knight）（共-4-条）"><a href="#4-3-11-马步形（Knight）（共-4-条）" class="headerlink" title="4.3.11 马步形（Knight）（共 4 条）"></a>4.3.11 马步形（Knight）（共 4 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（下方为 F 面）</th>
-<th style="text-align:left">标准公式</th>
+<th align="center">编号</th>
+<th align="left">俗称</th>
+<th align="center">图示（下方为 F 面）</th>
+<th align="left">标准公式</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>OLL 13</strong></td>
-<td style="text-align:left">右马步1</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_13.png" alt="OLL 13"></td>
-<td style="text-align:left"><code>f (R U R2 U&#39; R&#39; U) R U&#39; f&#39;</code></td>
+<tbody><tr>
+<td align="center"><strong>OLL 13</strong></td>
+<td align="left">右马步1</td>
+<td align="center"><img src="/2024/07/26/cube/oll_13.png" alt="OLL 13"></td>
+<td align="left"><code>f (R U R2 U&#39; R&#39; U) R U&#39; f&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 14</strong></td>
-<td style="text-align:left">左马步1</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_14.png" alt="OLL 14"></td>
-<td style="text-align:left"><code>R&#39; F R U R&#39; F&#39; R F U&#39; F&#39;</code></td>
+<td align="center"><strong>OLL 14</strong></td>
+<td align="left">左马步1</td>
+<td align="center"><img src="/2024/07/26/cube/oll_14.png" alt="OLL 14"></td>
+<td align="left"><code>R&#39; F R U R&#39; F&#39; R F U&#39; F&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 15</strong></td>
-<td style="text-align:left">左马步2</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_15.png" alt="OLL 15"></td>
-<td style="text-align:left"><code>l&#39; U&#39; l (L&#39; U&#39; L U) l&#39; U l</code></td>
+<td align="center"><strong>OLL 15</strong></td>
+<td align="left">左马步2</td>
+<td align="center"><img src="/2024/07/26/cube/oll_15.png" alt="OLL 15"></td>
+<td align="left"><code>l&#39; U&#39; l (L&#39; U&#39; L U) l&#39; U l</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 16</strong></td>
-<td style="text-align:left">右马步2</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_16.png" alt="OLL 16"></td>
-<td style="text-align:left"><code>r U r&#39; (R U R&#39; U&#39;) r U&#39; r&#39;</code></td>
+<td align="center"><strong>OLL 16</strong></td>
+<td align="left">右马步2</td>
+<td align="center"><img src="/2024/07/26/cube/oll_16.png" alt="OLL 16"></td>
+<td align="left"><code>r U r&#39; (R U R&#39; U&#39;) r U&#39; r&#39;</code></td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-3-12-小闪电形（共-4-条）"><a href="#4-3-12-小闪电形（共-4-条）" class="headerlink" title="4.3.12 小闪电形（共 4 条）"></a>4.3.12 小闪电形（共 4 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-3-12-小闪电形（共-4-条）"><a href="#4-3-12-小闪电形（共-4-条）" class="headerlink" title="4.3.12 小闪电形（共 4 条）"></a>4.3.12 小闪电形（共 4 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（下方为 F 面）</th>
-<th style="text-align:left">标准公式</th>
+<th align="center">编号</th>
+<th align="left">俗称</th>
+<th align="center">图示（下方为 F 面）</th>
+<th align="left">标准公式</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>OLL 07</strong></td>
-<td style="text-align:left">胖小鱼1</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_07.png" alt="OLL 07"></td>
-<td style="text-align:left"><code>r U R&#39; U R U2 r&#39;</code></td>
+<tbody><tr>
+<td align="center"><strong>OLL 07</strong></td>
+<td align="left">胖小鱼1</td>
+<td align="center"><img src="/2024/07/26/cube/oll_07.png" alt="OLL 07"></td>
+<td align="left"><code>r U R&#39; U R U2 r&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 08</strong></td>
-<td style="text-align:left">胖小鱼2</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_08.png" alt="OLL 08"></td>
-<td style="text-align:left"><code>r&#39; U&#39; R U&#39; R&#39; U2 r</code></td>
+<td align="center"><strong>OLL 08</strong></td>
+<td align="left">胖小鱼2</td>
+<td align="center"><img src="/2024/07/26/cube/oll_08.png" alt="OLL 08"></td>
+<td align="left"><code>r&#39; U&#39; R U&#39; R&#39; U2 r</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 11</strong></td>
-<td style="text-align:left">右下闪电</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_11.png" alt="OLL 11"></td>
-<td style="text-align:left"><code>r&#39; R2 U R&#39; U R U2 R&#39; U M&#39;</code></td>
+<td align="center"><strong>OLL 11</strong></td>
+<td align="left">右下闪电</td>
+<td align="center"><img src="/2024/07/26/cube/oll_11.png" alt="OLL 11"></td>
+<td align="left"><code>r&#39; R2 U R&#39; U R U2 R&#39; U M&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 12</strong></td>
-<td style="text-align:left">左下闪电</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_12.png" alt="OLL 12"></td>
-<td style="text-align:left"><code>M&#39; (R&#39; U&#39; R U&#39; R&#39; U2 R) U&#39; M</code></td>
+<td align="center"><strong>OLL 12</strong></td>
+<td align="left">左下闪电</td>
+<td align="center"><img src="/2024/07/26/cube/oll_12.png" alt="OLL 12"></td>
+<td align="left"><code>M&#39; (R&#39; U&#39; R U&#39; R&#39; U2 R) U&#39; M</code></td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-3-13-大闪电形（共-2-条）"><a href="#4-3-13-大闪电形（共-2-条）" class="headerlink" title="4.3.13 大闪电形（共 2 条）"></a>4.3.13 大闪电形（共 2 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-3-13-大闪电形（共-2-条）"><a href="#4-3-13-大闪电形（共-2-条）" class="headerlink" title="4.3.13 大闪电形（共 2 条）"></a>4.3.13 大闪电形（共 2 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（下方为 F 面）</th>
-<th style="text-align:left">标准公式</th>
+<th align="center">编号</th>
+<th align="left">俗称</th>
+<th align="center">图示（下方为 F 面）</th>
+<th align="left">标准公式</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>OLL 39</strong></td>
-<td style="text-align:left">右大闪电</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_39.png" alt="OLL 39"></td>
-<td style="text-align:left"><code>L F&#39; (L&#39; U&#39; L U) F U&#39; L&#39;</code></td>
+<tbody><tr>
+<td align="center"><strong>OLL 39</strong></td>
+<td align="left">右大闪电</td>
+<td align="center"><img src="/2024/07/26/cube/oll_39.png" alt="OLL 39"></td>
+<td align="left"><code>L F&#39; (L&#39; U&#39; L U) F U&#39; L&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 40</strong></td>
-<td style="text-align:left">左大闪电</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_40.png" alt="OLL 40"></td>
-<td style="text-align:left"><code>R&#39; F (R U R&#39; U&#39;) F&#39; U R</code></td>
+<td align="center"><strong>OLL 40</strong></td>
+<td align="left">左大闪电</td>
+<td align="center"><img src="/2024/07/26/cube/oll_40.png" alt="OLL 40"></td>
+<td align="left"><code>R&#39; F (R U R&#39; U&#39;) F&#39; U R</code></td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-3-14-仙人掌形（Awkward）（共-4-条）"><a href="#4-3-14-仙人掌形（Awkward）（共-4-条）" class="headerlink" title="4.3.14 仙人掌形（Awkward）（共 4 条）"></a>4.3.14 仙人掌形（Awkward）（共 4 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-3-14-仙人掌形（Awkward）（共-4-条）"><a href="#4-3-14-仙人掌形（Awkward）（共-4-条）" class="headerlink" title="4.3.14 仙人掌形（Awkward）（共 4 条）"></a>4.3.14 仙人掌形（Awkward）（共 4 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（下方为 F 面）</th>
-<th style="text-align:left">标准公式</th>
+<th align="center">编号</th>
+<th align="left">俗称</th>
+<th align="center">图示（下方为 F 面）</th>
+<th align="left">标准公式</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>OLL 29</strong></td>
-<td style="text-align:left">右仙人掌</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_29.png" alt="OLL 29"></td>
-<td style="text-align:left"><code>(R U R&#39; U&#39;) (R U&#39; R&#39; F&#39; U&#39; F) (R U R&#39;)</code></td>
+<tbody><tr>
+<td align="center"><strong>OLL 29</strong></td>
+<td align="left">右仙人掌</td>
+<td align="center"><img src="/2024/07/26/cube/oll_29.png" alt="OLL 29"></td>
+<td align="left"><code>(R U R&#39; U&#39;) (R U&#39; R&#39; F&#39; U&#39; F) (R U R&#39;)</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 30</strong></td>
-<td style="text-align:left">左仙人掌</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_30.png" alt="OLL 30"></td>
-<td style="text-align:left"><code>F U (R U2 R&#39; U&#39;) (R U2 R&#39; U&#39;) F&#39;</code></td>
+<td align="center"><strong>OLL 30</strong></td>
+<td align="left">左仙人掌</td>
+<td align="center"><img src="/2024/07/26/cube/oll_30.png" alt="OLL 30"></td>
+<td align="left"><code>F U (R U2 R&#39; U&#39;) (R U2 R&#39; U&#39;) F&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 41</strong></td>
-<td style="text-align:left">右头灯仙人掌</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_41.png" alt="OLL 41"></td>
-<td style="text-align:left"><code>(R U R&#39; U R U2 R&#39;) F (R U R&#39; U&#39;) F&#39;</code></td>
+<td align="center"><strong>OLL 41</strong></td>
+<td align="left">右头灯仙人掌</td>
+<td align="center"><img src="/2024/07/26/cube/oll_41.png" alt="OLL 41"></td>
+<td align="left"><code>(R U R&#39; U R U2 R&#39;) F (R U R&#39; U&#39;) F&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 42</strong></td>
-<td style="text-align:left">左头灯仙人掌</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_42.png" alt="OLL 42"></td>
-<td style="text-align:left"><code>(R&#39; U&#39; R U&#39; R&#39; U2 R) F (R U R&#39; U&#39;) F&#39;</code></td>
+<td align="center"><strong>OLL 42</strong></td>
+<td align="left">左头灯仙人掌</td>
+<td align="center"><img src="/2024/07/26/cube/oll_42.png" alt="OLL 42"></td>
+<td align="left"><code>(R&#39; U&#39; R U&#39; R&#39; U2 R) F (R U R&#39; U&#39;) F&#39;</code></td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-3-15-拐角形（小L形）（共-6-条）"><a href="#4-3-15-拐角形（小L形）（共-6-条）" class="headerlink" title="4.3.15 拐角形（小L形）（共 6 条）"></a>4.3.15 拐角形（小L形）（共 6 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-3-15-拐角形（小L形）（共-6-条）"><a href="#4-3-15-拐角形（小L形）（共-6-条）" class="headerlink" title="4.3.15 拐角形（小L形）（共 6 条）"></a>4.3.15 拐角形（小L形）（共 6 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">编号</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（下方为 F 面）</th>
-<th style="text-align:left">标准公式</th>
+<th align="center">编号</th>
+<th align="left">俗称</th>
+<th align="center">图示（下方为 F 面）</th>
+<th align="left">标准公式</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>OLL 47</strong></td>
-<td style="text-align:left">L1（左双Sexy）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_47.png" alt="OLL 47"></td>
-<td style="text-align:left"><code>F&#39; (L&#39; U&#39; L U) (L&#39; U&#39; L U) F</code></td>
+<tbody><tr>
+<td align="center"><strong>OLL 47</strong></td>
+<td align="left">L1（左双Sexy）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_47.png" alt="OLL 47"></td>
+<td align="left"><code>F&#39; (L&#39; U&#39; L U) (L&#39; U&#39; L U) F</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 48</strong></td>
-<td style="text-align:left">L2（右双Sexy）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_48.png" alt="OLL 48"></td>
-<td style="text-align:left"><code>F (R U R&#39; U&#39;) (R U R&#39; U&#39;) F&#39;</code></td>
+<td align="center"><strong>OLL 48</strong></td>
+<td align="left">L2（右双Sexy）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_48.png" alt="OLL 48"></td>
+<td align="left"><code>F (R U R&#39; U&#39;) (R U R&#39; U&#39;) F&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 49</strong></td>
-<td style="text-align:left">L3（右宽转）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_49.png" alt="OLL 49"></td>
-<td style="text-align:left"><code>r U&#39; r2 U r2 U r2 U&#39; r</code></td>
+<td align="center"><strong>OLL 49</strong></td>
+<td align="left">L3（右宽转）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_49.png" alt="OLL 49"></td>
+<td align="left"><code>r U&#39; r2 U r2 U r2 U&#39; r</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 50</strong></td>
-<td style="text-align:left">L4（左宽转）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_50.png" alt="OLL 50"></td>
-<td style="text-align:left"><code>r&#39; U r2 U&#39; r2 U&#39; r2 U r&#39;</code></td>
+<td align="center"><strong>OLL 50</strong></td>
+<td align="left">L4（左宽转）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_50.png" alt="OLL 50"></td>
+<td align="left"><code>r&#39; U r2 U&#39; r2 U&#39; r2 U r&#39;</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 53</strong></td>
-<td style="text-align:left">L5（左双鱼）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_53.png" alt="OLL 53"></td>
-<td style="text-align:left"><code>r&#39; U&#39; R U&#39; R&#39; U R U&#39; R&#39; U2 r</code></td>
+<td align="center"><strong>OLL 53</strong></td>
+<td align="left">L5（左双鱼）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_53.png" alt="OLL 53"></td>
+<td align="left"><code>r&#39; U&#39; R U&#39; R&#39; U R U&#39; R&#39; U2 r</code></td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>OLL 54</strong></td>
-<td style="text-align:left">L6（右双鱼）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/oll_54.png" alt="OLL 54"></td>
-<td style="text-align:left"><code>r U R&#39; U R U&#39; R&#39; U R U2 r&#39;</code></td>
+<td align="center"><strong>OLL 54</strong></td>
+<td align="left">L6（右双鱼）</td>
+<td align="center"><img src="/2024/07/26/cube/oll_54.png" alt="OLL 54"></td>
+<td align="left"><code>r U R&#39; U R U&#39; R&#39; U R U2 r&#39;</code></td>
 </tr>
-</tbody>
-</table>
-</div>
+</tbody></table>
 <hr>
-<h3 id="4-4-PLL（Permutation-of-the-Last-Layer，顶层置换全-21-条公式）"><a href="#4-4-PLL（Permutation-of-the-Last-Layer，顶层置换全-21-条公式）" class="headerlink" title="4.4 PLL（Permutation of the Last Layer，顶层置换全 21 条公式）"></a>4.4 PLL（Permutation of the Last Layer，顶层置换全 21 条公式）</h3><p>PLL 是 CFOP 的最后一步，在保持顶面全黄的前提下，一次性将顶层角块与棱块归位复原。图示中：<strong>外围彩色色条 = 顶层侧面真实颜色，黑色箭头 = 角块置换轨迹，蓝色箭头 = 棱块置换轨迹，正下方为前面（F 面）</strong>。</p>
+<h3 id="4-4-PLL（Permutation-of-the-Last-Layer，顶层置换全-21-条公式）"><a href="#4-4-PLL（Permutation-of-the-Last-Layer，顶层置换全-21-条公式）" class="headerlink" title="4.4 PLL（Permutation of the Last Layer，顶层置换全 21 条公式）"></a>4.4 PLL（Permutation of the Last Layer，顶层置换全 21 条公式）</h3><p>PLL 是 CFOP 的最后一步，在保持顶面全黄的前提下，一次性将顶层角块与棱块归位复原。图示中：<strong>外围彩色色条 &#x3D; 顶层侧面真实颜色，黑色箭头 &#x3D; 角块置换轨迹，蓝色箭头 &#x3D; 棱块置换轨迹，正下方为前面（F 面）</strong>。</p>
 <blockquote>
 <p><strong>新手速通：两步法 PLL（2-Look PLL，共 6 条必背）</strong><br>初期只需先记 <strong>6 条</strong>即可解决所有 PLL：</p>
 <ul>
@@ -1649,228 +1535,208 @@
 <li><strong>第二步（归位四棱，4 条）</strong>：直接背熟下方 <strong>4.4.1 仅换棱（Ua、Ub、H、Z）</strong> 全部 4 条。</li>
 </ul>
 </blockquote>
-<h4 id="4-4-1-仅换棱（EPLL）（共-4-条）"><a href="#4-4-1-仅换棱（EPLL）（共-4-条）" class="headerlink" title="4.4.1 仅换棱（EPLL）（共 4 条）"></a>4.4.1 仅换棱（EPLL）（共 4 条）</h4><div class="table-container">
-<table>
+<h4 id="4-4-1-仅换棱（EPLL）（共-4-条）"><a href="#4-4-1-仅换棱（EPLL）（共-4-条）" class="headerlink" title="4.4.1 仅换棱（EPLL）（共 4 条）"></a>4.4.1 仅换棱（EPLL）（共 4 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">名称</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（黑=角 / 蓝=棱）</th>
-<th style="text-align:left">标准公式</th>
-<th style="text-align:left">快速识别特征</th>
+<th align="center">名称</th>
+<th align="left">俗称</th>
+<th align="center">图示（黑&#x3D;角 &#x2F; 蓝&#x3D;棱）</th>
+<th align="left">标准公式</th>
+<th align="left">快速识别特征</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>Ua</strong></td>
-<td style="text-align:left">逆时针三棱换</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Ua.png" alt="PLL Ua"></td>
-<td style="text-align:left"><code>R U&#39; R U R U R U&#39; R&#39; U&#39; R2</code></td>
-<td style="text-align:left">后侧整条同色，前三棱逆时针循环</td>
+<tbody><tr>
+<td align="center"><strong>Ua</strong></td>
+<td align="left">逆时针三棱换</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Ua.png" alt="PLL Ua"></td>
+<td align="left"><code>R U&#39; R U R U R U&#39; R&#39; U&#39; R2</code></td>
+<td align="left">后侧整条同色，前三棱逆时针循环</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>Ub</strong></td>
-<td style="text-align:left">顺时针三棱换</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Ub.png" alt="PLL Ub"></td>
-<td style="text-align:left"><code>R2 U R U R&#39; U&#39; R&#39; U&#39; R&#39; U R&#39;</code></td>
-<td style="text-align:left">后侧整条同色，前三棱顺时针循环</td>
+<td align="center"><strong>Ub</strong></td>
+<td align="left">顺时针三棱换</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Ub.png" alt="PLL Ub"></td>
+<td align="left"><code>R2 U R U R&#39; U&#39; R&#39; U&#39; R&#39; U R&#39;</code></td>
+<td align="left">后侧整条同色，前三棱顺时针循环</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>H</strong></td>
-<td style="text-align:left">十字对棱换</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_H.png" alt="PLL H"></td>
-<td style="text-align:left"><code>M2 U M2 U2 M2 U M2</code></td>
-<td style="text-align:left">四面均有头灯且中棱为对立色，十字对棱换</td>
+<td align="center"><strong>H</strong></td>
+<td align="left">十字对棱换</td>
+<td align="center"><img src="/2024/07/26/cube/pll_H.png" alt="PLL H"></td>
+<td align="left"><code>M2 U M2 U2 M2 U M2</code></td>
+<td align="left">四面均有头灯且中棱为对立色，十字对棱换</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>Z</strong></td>
-<td style="text-align:left">相邻对棱换</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Z.png" alt="PLL Z"></td>
-<td style="text-align:left"><code>M&#39; U M2 U M2 U M&#39; U2 M2</code></td>
-<td style="text-align:left">无头灯，两对相邻棱互换（前右+后左）</td>
+<td align="center"><strong>Z</strong></td>
+<td align="left">相邻对棱换</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Z.png" alt="PLL Z"></td>
+<td align="left"><code>M&#39; U M2 U M2 U M&#39; U2 M2</code></td>
+<td align="left">无头灯，两对相邻棱互换（前右+后左）</td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-4-2-仅换角（CPLL）（共-3-条）"><a href="#4-4-2-仅换角（CPLL）（共-3-条）" class="headerlink" title="4.4.2 仅换角（CPLL）（共 3 条）"></a>4.4.2 仅换角（CPLL）（共 3 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-4-2-仅换角（CPLL）（共-3-条）"><a href="#4-4-2-仅换角（CPLL）（共-3-条）" class="headerlink" title="4.4.2 仅换角（CPLL）（共 3 条）"></a>4.4.2 仅换角（CPLL）（共 3 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">名称</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（黑=角 / 蓝=棱）</th>
-<th style="text-align:left">标准公式</th>
-<th style="text-align:left">快速识别特征</th>
+<th align="center">名称</th>
+<th align="left">俗称</th>
+<th align="center">图示（黑&#x3D;角 &#x2F; 蓝&#x3D;棱）</th>
+<th align="left">标准公式</th>
+<th align="left">快速识别特征</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>Aa</strong></td>
-<td style="text-align:left">顺时针三角换</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Aa.png" alt="PLL Aa"></td>
-<td style="text-align:left"><code>x (R&#39; U R&#39;) D2 (R U&#39; R&#39;) D2 R2 x&#39;</code></td>
-<td style="text-align:left">左后角 2×2 同色块，其余三角顺时针循环</td>
+<tbody><tr>
+<td align="center"><strong>Aa</strong></td>
+<td align="left">顺时针三角换</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Aa.png" alt="PLL Aa"></td>
+<td align="left"><code>x (R&#39; U R&#39;) D2 (R U&#39; R&#39;) D2 R2 x&#39;</code></td>
+<td align="left">左后角 2×2 同色块，其余三角顺时针循环</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>Ab</strong></td>
-<td style="text-align:left">逆时针三角换</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Ab.png" alt="PLL Ab"></td>
-<td style="text-align:left"><code>x R2 D2 (R U R&#39;) D2 (R U&#39; R) x&#39;</code></td>
-<td style="text-align:left">左前角 2×2 同色块，其余三角逆时针循环</td>
+<td align="center"><strong>Ab</strong></td>
+<td align="left">逆时针三角换</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Ab.png" alt="PLL Ab"></td>
+<td align="left"><code>x R2 D2 (R U R&#39;) D2 (R U&#39; R) x&#39;</code></td>
+<td align="left">左前角 2×2 同色块，其余三角逆时针循环</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>E</strong></td>
-<td style="text-align:left">双对角交换</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_E.png" alt="PLL E"></td>
-<td style="text-align:left"><code>x&#39; (R U&#39; R&#39; D) (R U R&#39; D&#39;) (R U R&#39; D) (R U&#39; R&#39; D&#39;) x</code></td>
-<td style="text-align:left">无头灯无色条，左右两对角块分别互换</td>
+<td align="center"><strong>E</strong></td>
+<td align="left">双对角交换</td>
+<td align="center"><img src="/2024/07/26/cube/pll_E.png" alt="PLL E"></td>
+<td align="left"><code>x&#39; (R U&#39; R&#39; D) (R U R&#39; D&#39;) (R U R&#39; D) (R U&#39; R&#39; D&#39;) x</code></td>
+<td align="left">无头灯无色条，左右两对角块分别互换</td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-4-3-邻角交换（共-6-条）"><a href="#4-4-3-邻角交换（共-6-条）" class="headerlink" title="4.4.3 邻角交换（共 6 条）"></a>4.4.3 邻角交换（共 6 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-4-3-邻角交换（共-6-条）"><a href="#4-4-3-邻角交换（共-6-条）" class="headerlink" title="4.4.3 邻角交换（共 6 条）"></a>4.4.3 邻角交换（共 6 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">名称</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（黑=角 / 蓝=棱）</th>
-<th style="text-align:left">标准公式</th>
-<th style="text-align:left">快速识别特征</th>
+<th align="center">名称</th>
+<th align="left">俗称</th>
+<th align="center">图示（黑&#x3D;角 &#x2F; 蓝&#x3D;棱）</th>
+<th align="left">标准公式</th>
+<th align="left">快速识别特征</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>T</strong></td>
-<td style="text-align:left">T字换（最经典）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_T.png" alt="PLL T"></td>
-<td style="text-align:left"><code>(R U R&#39; U&#39;) R&#39; F R2 U&#39; R&#39; U&#39; R U R&#39; F&#39;</code></td>
-<td style="text-align:left">左侧头灯 + 前后各有一组 2 连色条（最顺手）</td>
+<tbody><tr>
+<td align="center"><strong>T</strong></td>
+<td align="left">T字换（最经典）</td>
+<td align="center"><img src="/2024/07/26/cube/pll_T.png" alt="PLL T"></td>
+<td align="left"><code>(R U R&#39; U&#39;) R&#39; F R2 U&#39; R&#39; U&#39; R U R&#39; F&#39;</code></td>
+<td align="left">左侧头灯 + 前后各有一组 2 连色条（最顺手）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>Jb</strong></td>
-<td style="text-align:left">J字换（右顺手）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Jb.png" alt="PLL Jb"></td>
-<td style="text-align:left"><code>(R U R&#39; F&#39;) (R U R&#39; U&#39;) R&#39; F R2 U&#39; R&#39;</code></td>
-<td style="text-align:left">左侧整条同色 + 右前 2 连块，右顺手 J 字换</td>
+<td align="center"><strong>Jb</strong></td>
+<td align="left">J字换（右顺手）</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Jb.png" alt="PLL Jb"></td>
+<td align="left"><code>(R U R&#39; F&#39;) (R U R&#39; U&#39;) R&#39; F R2 U&#39; R&#39;</code></td>
+<td align="left">左侧整条同色 + 右前 2 连块，右顺手 J 字换</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>Ja</strong></td>
-<td style="text-align:left">J字换（左/镜像）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Ja.png" alt="PLL Ja"></td>
-<td style="text-align:left"><code>x R2 F R F&#39; R U2 r&#39; U r U2 x&#39;</code></td>
-<td style="text-align:left">左侧整条同色 + 右后 2 连块，镜像 J 字换</td>
+<td align="center"><strong>Ja</strong></td>
+<td align="left">J字换（左&#x2F;镜像）</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Ja.png" alt="PLL Ja"></td>
+<td align="left"><code>x R2 F R F&#39; R U2 r&#39; U r U2 x&#39;</code></td>
+<td align="left">左侧整条同色 + 右后 2 连块，镜像 J 字换</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>Ra</strong></td>
-<td style="text-align:left">R字换a</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Ra.png" alt="PLL Ra"></td>
-<td style="text-align:left"><code>(R U&#39; R&#39; U&#39;) (R U R D) (R&#39; U&#39; R D&#39;) (R&#39; U2 R&#39;)</code></td>
-<td style="text-align:left">前侧头灯 + 右前 2 连块（左前角与右后棱联动）</td>
+<td align="center"><strong>Ra</strong></td>
+<td align="left">R字换a</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Ra.png" alt="PLL Ra"></td>
+<td align="left"><code>(R U&#39; R&#39; U&#39;) (R U R D) (R&#39; U&#39; R D&#39;) (R&#39; U2 R&#39;)</code></td>
+<td align="left">前侧头灯 + 右前 2 连块（左前角与右后棱联动）</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>Rb</strong></td>
-<td style="text-align:left">R字换b</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Rb.png" alt="PLL Rb"></td>
-<td style="text-align:left"><code>(R&#39; U2 R U2) R&#39; F (R U R&#39; U&#39;) R&#39; F&#39; R2</code></td>
-<td style="text-align:left">后侧头灯 + 右后 2 连块，Ra 的镜像</td>
+<td align="center"><strong>Rb</strong></td>
+<td align="left">R字换b</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Rb.png" alt="PLL Rb"></td>
+<td align="left"><code>(R&#39; U2 R U2) R&#39; F (R U R&#39; U&#39;) R&#39; F&#39; R2</code></td>
+<td align="left">后侧头灯 + 右后 2 连块，Ra 的镜像</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>F</strong></td>
-<td style="text-align:left">F字换（整条边）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_F.png" alt="PLL F"></td>
-<td style="text-align:left"><code>R&#39; U&#39; F&#39; (R U R&#39; U&#39;) R&#39; F R2 U&#39; R&#39; U&#39; R U R&#39; U R</code></td>
-<td style="text-align:left">左侧整条同色，其余三面均无头灯无连块</td>
+<td align="center"><strong>F</strong></td>
+<td align="left">F字换（整条边）</td>
+<td align="center"><img src="/2024/07/26/cube/pll_F.png" alt="PLL F"></td>
+<td align="left"><code>R&#39; U&#39; F&#39; (R U R&#39; U&#39;) R&#39; F R2 U&#39; R&#39; U&#39; R U R&#39; U R</code></td>
+<td align="left">左侧整条同色，其余三面均无头灯无连块</td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-4-4-对角交换（共-4-条）"><a href="#4-4-4-对角交换（共-4-条）" class="headerlink" title="4.4.4 对角交换（共 4 条）"></a>4.4.4 对角交换（共 4 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-4-4-对角交换（共-4-条）"><a href="#4-4-4-对角交换（共-4-条）" class="headerlink" title="4.4.4 对角交换（共 4 条）"></a>4.4.4 对角交换（共 4 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">名称</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（黑=角 / 蓝=棱）</th>
-<th style="text-align:left">标准公式</th>
-<th style="text-align:left">快速识别特征</th>
+<th align="center">名称</th>
+<th align="left">俗称</th>
+<th align="center">图示（黑&#x3D;角 &#x2F; 蓝&#x3D;棱）</th>
+<th align="left">标准公式</th>
+<th align="left">快速识别特征</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>Y</strong></td>
-<td style="text-align:left">Y字换</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Y.png" alt="PLL Y"></td>
-<td style="text-align:left"><code>F R U&#39; R&#39; U&#39; R U R&#39; F&#39; (R U R&#39; U&#39;) (R&#39; F R F&#39;)</code></td>
-<td style="text-align:left">左后角 2×2 同色块，无头灯，对角换</td>
+<tbody><tr>
+<td align="center"><strong>Y</strong></td>
+<td align="left">Y字换</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Y.png" alt="PLL Y"></td>
+<td align="left"><code>F R U&#39; R&#39; U&#39; R U R&#39; F&#39; (R U R&#39; U&#39;) (R&#39; F R F&#39;)</code></td>
+<td align="left">左后角 2×2 同色块，无头灯，对角换</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>V</strong></td>
-<td style="text-align:left">V字换</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_V.png" alt="PLL V"></td>
-<td style="text-align:left"><code>R&#39; U R&#39; U&#39; y R&#39; F&#39; R2 U&#39; R&#39; U R&#39; F R F</code></td>
-<td style="text-align:left">左后角 2×2 同色块，右侧两棱与对角交换</td>
+<td align="center"><strong>V</strong></td>
+<td align="left">V字换</td>
+<td align="center"><img src="/2024/07/26/cube/pll_V.png" alt="PLL V"></td>
+<td align="left"><code>R&#39; U R&#39; U&#39; y R&#39; F&#39; R2 U&#39; R&#39; U R&#39; F R F</code></td>
+<td align="left">左后角 2×2 同色块，右侧两棱与对角交换</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>Na</strong></td>
-<td style="text-align:left">N字换a</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Na.png" alt="PLL Na"></td>
-<td style="text-align:left"><code>(R U R&#39; U) (R U R&#39; F&#39;) (R U R&#39; U&#39;) R&#39; F R2 U&#39; R&#39; U2 R U&#39; R&#39;</code></td>
-<td style="text-align:left">四面均为「右2连+左1单」对称分布</td>
+<td align="center"><strong>Na</strong></td>
+<td align="left">N字换a</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Na.png" alt="PLL Na"></td>
+<td align="left"><code>(R U R&#39; U) (R U R&#39; F&#39;) (R U R&#39; U&#39;) R&#39; F R2 U&#39; R&#39; U2 R U&#39; R&#39;</code></td>
+<td align="left">四面均为「右2连+左1单」对称分布</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>Nb</strong></td>
-<td style="text-align:left">N字换b</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Nb.png" alt="PLL Nb"></td>
-<td style="text-align:left"><code>(R&#39; U R U&#39;) (R&#39; F&#39; U&#39; F) (R U R&#39; F) R&#39; F&#39; R U&#39; R</code></td>
-<td style="text-align:left">四面均为「左2连+右1单」对称分布</td>
+<td align="center"><strong>Nb</strong></td>
+<td align="left">N字换b</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Nb.png" alt="PLL Nb"></td>
+<td align="left"><code>(R&#39; U R U&#39;) (R&#39; F&#39; U&#39; F) (R U R&#39; F) R&#39; F&#39; R U&#39; R</code></td>
+<td align="left">四面均为「左2连+右1单」对称分布</td>
 </tr>
-</tbody>
-</table>
-</div>
-<h4 id="4-4-5-G字换（角棱三循环）（共-4-条）"><a href="#4-4-5-G字换（角棱三循环）（共-4-条）" class="headerlink" title="4.4.5 G字换（角棱三循环）（共 4 条）"></a>4.4.5 G字换（角棱三循环）（共 4 条）</h4><div class="table-container">
-<table>
+</tbody></table>
+<h4 id="4-4-5-G字换（角棱三循环）（共-4-条）"><a href="#4-4-5-G字换（角棱三循环）（共-4-条）" class="headerlink" title="4.4.5 G字换（角棱三循环）（共 4 条）"></a>4.4.5 G字换（角棱三循环）（共 4 条）</h4><table>
 <thead>
 <tr>
-<th style="text-align:center">名称</th>
-<th style="text-align:left">俗称</th>
-<th style="text-align:center">图示（黑=角 / 蓝=棱）</th>
-<th style="text-align:left">标准公式</th>
-<th style="text-align:left">快速识别特征</th>
+<th align="center">名称</th>
+<th align="left">俗称</th>
+<th align="center">图示（黑&#x3D;角 &#x2F; 蓝&#x3D;棱）</th>
+<th align="left">标准公式</th>
+<th align="left">快速识别特征</th>
 </tr>
 </thead>
-<tbody>
-<tr>
-<td style="text-align:center"><strong>Ga</strong></td>
-<td style="text-align:left">Ga（左头灯+前右块）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Ga.png" alt="PLL Ga"></td>
-<td style="text-align:left"><code>R2 U R&#39; U R&#39; U&#39; R U&#39; R2 (U&#39; D) R&#39; U R D&#39;</code></td>
-<td style="text-align:left">左侧头灯 + 前右 2 连色条</td>
+<tbody><tr>
+<td align="center"><strong>Ga</strong></td>
+<td align="left">Ga（左头灯+前右块）</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Ga.png" alt="PLL Ga"></td>
+<td align="left"><code>R2 U R&#39; U R&#39; U&#39; R U&#39; R2 (U&#39; D) R&#39; U R D&#39;</code></td>
+<td align="left">左侧头灯 + 前右 2 连色条</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>Gb</strong></td>
-<td style="text-align:left">Gb（左头灯+后右块）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Gb.png" alt="PLL Gb"></td>
-<td style="text-align:left"><code>R&#39; U&#39; R (U D&#39;) R2 U R&#39; U R U&#39; R U&#39; R2 D</code></td>
-<td style="text-align:left">左侧头灯 + 后右 2 连色条</td>
+<td align="center"><strong>Gb</strong></td>
+<td align="left">Gb（左头灯+后右块）</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Gb.png" alt="PLL Gb"></td>
+<td align="left"><code>R&#39; U&#39; R (U D&#39;) R2 U R&#39; U R U&#39; R U&#39; R2 D</code></td>
+<td align="left">左侧头灯 + 后右 2 连色条</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>Gc</strong></td>
-<td style="text-align:left">Gc（左头灯+前左块）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Gc.png" alt="PLL Gc"></td>
-<td style="text-align:left"><code>R2 U&#39; R U&#39; R U R&#39; U R2 (U D&#39;) R U&#39; R&#39; D</code></td>
-<td style="text-align:left">左侧头灯 + 前左 2 连色条</td>
+<td align="center"><strong>Gc</strong></td>
+<td align="left">Gc（左头灯+前左块）</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Gc.png" alt="PLL Gc"></td>
+<td align="left"><code>R2 U&#39; R U&#39; R U R&#39; U R2 (U D&#39;) R U&#39; R&#39; D</code></td>
+<td align="left">左侧头灯 + 前左 2 连色条</td>
 </tr>
 <tr>
-<td style="text-align:center"><strong>Gd</strong></td>
-<td style="text-align:left">Gd（左头灯+后左块）</td>
-<td style="text-align:center"><img src="/2024/07/26/cube/pll_Gd.png" alt="PLL Gd"></td>
-<td style="text-align:left"><code>R U R&#39; (U&#39; D) R2 U&#39; R U&#39; R&#39; U R&#39; U R2 D&#39;</code></td>
-<td style="text-align:left">左侧头灯 + 后左 2 连色条</td>
+<td align="center"><strong>Gd</strong></td>
+<td align="left">Gd（左头灯+后左块）</td>
+<td align="center"><img src="/2024/07/26/cube/pll_Gd.png" alt="PLL Gd"></td>
+<td align="left"><code>R U R&#39; (U&#39; D) R2 U&#39; R U&#39; R&#39; U R&#39; U R2 D&#39;</code></td>
+<td align="left">左侧头灯 + 后左 2 连色条</td>
 </tr>
-</tbody>
-</table>
-</div>
+</tbody></table>
 <hr>
 <h2 id="五、参考资料"><a href="#五、参考资料" class="headerlink" title="五、参考资料"></a>五、参考资料</h2><ul>
 <li><a target="_blank" rel="noopener" href="https://en.wikipedia.org/wiki/Rubik%27s_Cube">Rubik’s Cube - Wikipedia</a></li>
@@ -1982,19 +1848,19 @@
       <div class="site-state-item site-state-posts">
           <a href="/archives/">
         
-          <span class="site-state-item-count">159</span>
+          <span class="site-state-item-count">160</span>
           <span class="site-state-item-name">日志</span>
         </a>
       </div>
       <div class="site-state-item site-state-categories">
             <a href="/categories/">
-        <span class="site-state-item-count">47</span>
+        <span class="site-state-item-count">48</span>
         <span class="site-state-item-name">分类</span></a>
       </div>
       <div class="site-state-item site-state-tags">
             <a href="/tags/">
           
-        <span class="site-state-item-count">58</span>
+        <span class="site-state-item-count">62</span>
         <span class="site-state-item-name">标签</span></a>
       </div>
   </nav>
